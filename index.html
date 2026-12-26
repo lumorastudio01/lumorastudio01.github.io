@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -622,31 +621,31 @@ button {
   margin-top: 40px;
 }
 
-.portfolio-placeholder {
-  min-height: 250px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 23px;
+.portfolio-card {
+  overflow: hidden;
   border-radius: 20px;
-  border: 1px dashed var(--baby-brown);
   background: white;
+  box-shadow: var(--shadow);
 }
 
-.portfolio-placeholder span {
-  font-size: 33px;
-  color: var(--accent);
+.portfolio-card img {
+  width: 100%;
+  height: 330px;
+  object-fit: contain;
+  background: #F8F2F5;
 }
 
-.portfolio-placeholder h3 {
+.portfolio-card div {
+  padding: 16px 18px 18px;
+}
+
+.portfolio-card h3 {
   font-family: var(--heading);
-  font-size: 20px;
-  margin: 10px 0 5px;
+  font-size: 19px;
+  margin-bottom: 4px;
 }
 
-.portfolio-placeholder p {
+.portfolio-card p {
   color: var(--muted);
   font-size: 11px;
 }
@@ -1320,11 +1319,11 @@ button {
     </div>
 
     <div class="hero-image">
-      <img src="https://images.pexels.com/photos/29765795/pexels-photo-29765795/free-photo-of-stylish-pink-office-desk-flat-lay-with-stationery.jpeg?auto=compress&dpr=1&h=750&w=1260"
+      <img src="site-assets/sweet-bites-bakery.png"
            alt="Pastel creative workspace">
 
       <img class="hero-mini"
-           src="https://images.pexels.com/photos/11650477/pexels-photo-11650477.jpeg?auto=compress&dpr=1&h=750&w=1260"
+           src="site-assets/korean-workbook-cover.png"
            alt="Beautiful stationery">
 
       <span class="hero-sticker">made with love ✿</span>
@@ -1362,8 +1361,8 @@ button {
 
       <article class="collection-card">
         <div class="collection-photo">
-          <img src="https://images.pexels.com/photos/5721954/pexels-photo-5721954.jpeg?auto=compress&dpr=1&h=750&w=1260"
-               alt="Language learning notebook" loading="lazy">
+          <img src="site-assets/korean-workbook-cover.png"
+               alt="Cover of the Lumora Studio Korean Beginner Workbook" loading="lazy">
           <span class="photo-label">01 / LEARN</span>
         </div>
         <div class="collection-content">
@@ -1376,7 +1375,7 @@ button {
 
       <article class="collection-card">
         <div class="collection-photo">
-          <img src="https://images.pexels.com/photos/5905439/pexels-photo-5905439.jpeg?auto=compress&dpr=1&h=750&w=1260"
+          <img src="site-assets/sunday-worship-poster.png"
                alt="Student planning and study materials" loading="lazy">
           <span class="photo-label">02 / PLAN</span>
         </div>
@@ -1390,7 +1389,7 @@ button {
 
       <article class="collection-card">
         <div class="collection-photo">
-          <img src="https://images.pexels.com/photos/6483627/pexels-photo-6483627.jpeg?auto=compress&dpr=1&h=750&w=1260"
+          <img src="site-assets/velvera-sale-flyer.png"
                alt="Creative small business workspace" loading="lazy">
           <span class="photo-label">03 / BUILD</span>
         </div>
@@ -1404,7 +1403,7 @@ button {
 
       <article class="collection-card">
         <div class="collection-photo">
-          <img src="https://images.pexels.com/photos/29821870/pexels-photo-29821870/free-photo-of-elegant-wedding-invitation-flat-lay-with-accessories.jpeg?auto=compress&dpr=1&h=750&w=1260"
+          <img src="site-assets/aaliyah-birthday-invitation.png"
                alt="Elegant invitation and stationery" loading="lazy">
           <span class="photo-label">04 / CELEBRATE</span>
         </div>
@@ -1429,9 +1428,9 @@ button {
       <div>
         <p class="eyebrow">THE LUMORA SHOP</p>
         <h2 class="section-title">A little something <span>for you.</span></h2>
-        <p class="section-description">Explore the digital products and resources we're developing.</p>
+        <p class="section-description">Explore Lumora's learning resources, planning tools and creative collections.</p>
       </div>
-      <div class="shop-note">♡ NEW THINGS IN THE WORKS</div>
+      <div class="shop-note">♡ DIGITAL PRODUCTS & RESOURCES</div>
     </div>
 
     <div class="filters">
@@ -1446,110 +1445,60 @@ button {
 
       <article class="product-card" data-category="languages">
         <div class="product-photo">
-          <img src="https://images.pexels.com/photos/5721954/pexels-photo-5721954.jpeg?auto=compress&dpr=1&h=750&w=1260"
-               alt="Language learning notebook" loading="lazy">
+          <img src="site-assets/korean-workbook-cover.png" alt="Lumora Korean Beginner Workbook cover" loading="lazy">
           <span class="product-label">LANGUAGES</span>
         </div>
         <div class="product-content">
           <span class="product-category">LUMORA LANGUAGES</span>
           <h3>Korean Beginner Workbook</h3>
-          <p>Introductory Korean vocabulary, reading and practice resources.</p>
-          <div class="product-bottom">
-            <span class="status">Coming soon</span>
-            <button class="product-button" data-product="Korean Beginner Workbook">Enquire ♡</button>
-          </div>
+          <p>A beginner-friendly guide to Hangul, 150+ useful vocabulary words, pronunciation, reading drills and mini quizzes.</p>
+          <div class="product-bottom"><span class="status">₦3,500</span><button class="product-button" data-product="Korean Beginner Workbook">Enquire to order ♡</button></div>
         </div>
       </article>
 
       <article class="product-card" data-category="scholar">
         <div class="product-photo">
-          <img src="https://images.pexels.com/photos/5905439/pexels-photo-5905439.jpeg?auto=compress&dpr=1&h=750&w=1260"
-               alt="Student study planner" loading="lazy">
+          <img src="site-assets/scholarship-starter-kit.png" alt="Lumora Scholarship Starter Kit cover" loading="lazy">
           <span class="product-label">SCHOLAR</span>
         </div>
         <div class="product-content">
           <span class="product-category">LUMORA SCHOLAR</span>
-          <h3>Scholarship Planner</h3>
-          <p>Organise university research, applications and important deadlines.</p>
-          <div class="product-bottom">
-            <span class="status">Coming soon</span>
-            <button class="product-button" data-product="Scholarship Planner">Enquire ♡</button>
-          </div>
-        </div>
-      </article>
-
-      <article class="product-card" data-category="business">
-        <div class="product-photo">
-          <img src="https://images.pexels.com/photos/6483627/pexels-photo-6483627.jpeg?auto=compress&dpr=1&h=750&w=1260"
-               alt="Creative business planning" loading="lazy">
-          <span class="product-label">BUSINESS</span>
-        </div>
-        <div class="product-content">
-          <span class="product-category">LUMORA BUSINESS</span>
-          <h3>Social Media Template Pack</h3>
-          <p>Editable promotional posts, product showcases and story templates.</p>
-          <div class="product-bottom">
-            <span class="status">Coming soon</span>
-            <button class="product-button" data-product="Social Media Template Pack">Enquire ♡</button>
-          </div>
+          <h3>Scholarship Starter Kit</h3>
+          <p>A practical starting pack for researching opportunities, organising requirements, tracking deadlines and preparing applications.</p>
+          <div class="product-bottom"><span class="status">₦6,500</span><button class="product-button" data-product="Scholarship Starter Kit">Enquire to order ♡</button></div>
         </div>
       </article>
 
       <article class="product-card" data-category="invites">
         <div class="product-photo">
-          <img src="https://images.pexels.com/photos/29821870/pexels-photo-29821870/free-photo-of-elegant-wedding-invitation-flat-lay-with-accessories.jpeg?auto=compress&dpr=1&h=750&w=1260"
-               alt="Elegant invitations" loading="lazy">
+          <img src="site-assets/aaliyah-birthday-invitation.png" alt="Purple digital birthday invitation from the Lumora portfolio" loading="lazy">
           <span class="product-label">INVITES</span>
         </div>
         <div class="product-content">
           <span class="product-category">LUMORA INVITES</span>
-          <h3>Birthday Invitation</h3>
-          <p>A beautiful digital invitation for birthdays and celebrations.</p>
-          <div class="product-bottom">
-            <span class="status">Coming soon</span>
-            <button class="product-button" data-product="Birthday Invitation">Enquire ♡</button>
-          </div>
-        </div>
-      </article>
-
-      <article class="product-card" data-category="scholar">
-        <div class="product-photo">
-          <img src="https://images.pexels.com/photos/11650477/pexels-photo-11650477.jpeg?auto=compress&dpr=1&h=750&w=1260"
-               alt="Study stationery" loading="lazy">
-          <span class="product-label">SCHOLAR</span>
-        </div>
-        <div class="product-content">
-          <span class="product-category">LUMORA SCHOLAR</span>
-          <h3>Student Study Planner</h3>
-          <p>Plan revision, assignments, study sessions and academic activities.</p>
-          <div class="product-bottom">
-            <span class="status">Coming soon</span>
-            <button class="product-button" data-product="Student Study Planner">Enquire ♡</button>
-          </div>
+          <h3>Digital Invitation Bundle</h3>
+          <p>A collection of digital invitation designs for birthdays, celebrations and special occasions.</p>
+          <div class="product-bottom"><span class="status">₦5,000</span><button class="product-button" data-product="Digital Invitation Bundle">Enquire to order ♡</button></div>
         </div>
       </article>
 
       <article class="product-card" data-category="business">
         <div class="product-photo">
-          <img src="https://images.pexels.com/photos/8970681/pexels-photo-8970681.jpeg?auto=compress&dpr=1&h=750&w=1260"
-               alt="Small business organisation" loading="lazy">
+          <img src="site-assets/social-media-calendar.png" alt="Lumora Social Media Content Calendar cover" loading="lazy">
           <span class="product-label">BUSINESS</span>
         </div>
         <div class="product-content">
           <span class="product-category">LUMORA BUSINESS</span>
-          <h3>Small Business Planner</h3>
-          <p>Helpful tools for content, customer orders and business tasks.</p>
-          <div class="product-bottom">
-            <span class="status">Coming soon</span>
-            <button class="product-button" data-product="Small Business Planner">Enquire ♡</button>
-          </div>
+          <h3>Social Media Content Calendar</h3>
+          <p>Plan content ideas, posting dates, captions and promotional themes for a more organised social media presence.</p>
+          <div class="product-bottom"><span class="status">₦6,000–₦10,000</span><button class="product-button" data-product="Social Media Content Calendar">Enquire to order ♡</button></div>
         </div>
       </article>
 
     </div>
 
     <div class="center" style="margin-top:35px">
-      <p class="script">More lovely things are on the way. ✿</p>
+      <p class="script">Thoughtful resources for learning, planning and creating. ✿</p>
     </div>
 
   </div>
@@ -1564,29 +1513,30 @@ button {
       <p class="eyebrow">A LITTLE LOOK AT OUR WORK</p>
       <h2 class="section-title">The creative <span>corner.</span></h2>
       <p class="section-description">
-        A growing collection of original Lumora projects.
-        Portfolio samples will be added as they're completed.
+        A selection of flyer and invitation designs created for the Lumora portfolio.
       </p>
     </div>
 
     <div class="portfolio-grid">
 
-      <article class="portfolio-placeholder">
-        <span>✿</span>
-        <h3>Flyer Designs</h3>
-        <p>Original promotional designs coming soon.</p>
+      <article class="portfolio-card">
+        <img src="site-assets/sweet-bites-bakery.png" alt="Sweet Bites Bakery promotional flyer" loading="lazy">
+        <div><h3>Sweet Bites Bakery</h3><p>Bakery promotion · Flyer design</p></div>
       </article>
 
-      <article class="portfolio-placeholder">
-        <span>♡</span>
-        <h3>Digital Invitations</h3>
-        <p>Custom invitation concepts coming soon.</p>
+      <article class="portfolio-card">
+        <img src="site-assets/aaliyah-birthday-invitation.png" alt="Aaliyah's elegant purple birthday invitation" loading="lazy">
+        <div><h3>Aaliyah's Birthday</h3><p>Event stationery · Digital invitation</p></div>
       </article>
 
-      <article class="portfolio-placeholder">
-        <span>✧</span>
-        <h3>Business Graphics</h3>
-        <p>Creative business designs coming soon.</p>
+      <article class="portfolio-card">
+        <img src="site-assets/sunday-worship-poster.png" alt="Salvation Ministries Sunday worship service poster" loading="lazy">
+        <div><h3>Sunday Worship Service</h3><p>Church event · Promotional poster</p></div>
+      </article>
+
+      <article class="portfolio-card">
+        <img src="site-assets/velvera-sale-flyer.png" alt="Velvèra end-of-season sale promotional flyer" loading="lazy">
+        <div><h3>Velvèra Sale</h3><p>Fashion promotion · Sales flyer</p></div>
       </article>
 
     </div>
@@ -1599,10 +1549,10 @@ button {
   <div class="container creative-grid">
 
     <div class="creative-gallery">
-      <img src="https://images.pexels.com/photos/29765795/pexels-photo-29765795/free-photo-of-stylish-pink-office-desk-flat-lay-with-stationery.jpeg?auto=compress&dpr=1&h=750&w=1260" alt="Creative workspace" loading="lazy">
-      <img src="https://images.pexels.com/photos/29821870/pexels-photo-29821870/free-photo-of-elegant-wedding-invitation-flat-lay-with-accessories.jpeg?auto=compress&dpr=1&h=750&w=1260" alt="Invitation stationery" loading="lazy">
-      <img src="https://images.pexels.com/photos/6483627/pexels-photo-6483627.jpeg?auto=compress&dpr=1&h=750&w=1260" alt="Business design workspace" loading="lazy">
-      <img src="https://images.pexels.com/photos/11650477/pexels-photo-11650477.jpeg?auto=compress&dpr=1&h=750&w=1260" alt="Creative materials" loading="lazy">
+      <img src="site-assets/sweet-bites-bakery.png" alt="Sweet Bites Bakery flyer design" loading="lazy">
+      <img src="site-assets/aaliyah-birthday-invitation.png" alt="Purple birthday invitation design" loading="lazy">
+      <img src="site-assets/sunday-worship-poster.png" alt="Sunday worship event poster design" loading="lazy">
+      <img src="site-assets/velvera-sale-flyer.png" alt="Velvèra fashion sale flyer design" loading="lazy">
     </div>
 
     <div class="creative-copy">
@@ -1615,7 +1565,7 @@ button {
           <div class="service-icon">🎀</div>
           <div>
             <h4>Promotional Flyers</h4>
-            <p>Business advertisements and announcements.</p>
+            <p>Business advertisements and announcements. <strong>₦3,000–₦5,000</strong></p>
           </div>
         </div>
 
@@ -1623,7 +1573,7 @@ button {
           <div class="service-icon">💌</div>
           <div>
             <h4>Custom Invitations</h4>
-            <p>Personalised digital event invitations.</p>
+            <p>Personalised digital event invitations. <strong>Bundle: ₦5,000</strong></p>
           </div>
         </div>
 
@@ -1631,7 +1581,7 @@ button {
           <div class="service-icon">🧁</div>
           <div>
             <h4>Social Media Designs</h4>
-            <p>Creative posts for businesses and creators.</p>
+            <p>Creative posts, content calendars and promotional graphics. <strong>Content calendar: ₦6,000–₦10,000</strong></p>
           </div>
         </div>
 
@@ -1639,7 +1589,15 @@ button {
           <div class="service-icon">📑</div>
           <div>
             <h4>Presentations</h4>
-            <p>Organised, attractive presentation designs.</p>
+            <p>Organised, attractive presentation designs. Pricing confirmed for each project.</p>
+          </div>
+        </div>
+
+        <div class="service">
+          <div class="service-icon">✨</div>
+          <div>
+            <h4>Wallpapers & Thumbnails</h4>
+            <p>TikTok wallpapers, video thumbnails and small digital graphics. <strong>₦500–₦1,000</strong></p>
           </div>
         </div>
       </div>
@@ -1678,7 +1636,7 @@ button {
       <article class="why-card">
         <div class="why-icon">✧</div>
         <h3>Always growing</h3>
-        <p>New resources and creative ideas are always in development.</p>
+        <p>A thoughtful mix of digital resources and creative services, made to help your ideas take shape.</p>
       </article>
     </div>
   </div>
@@ -1692,8 +1650,8 @@ button {
     <div class="about-box">
 
       <div class="about-images">
-        <img src="https://images.pexels.com/photos/29765795/pexels-photo-29765795/free-photo-of-stylish-pink-office-desk-flat-lay-with-stationery.jpeg?auto=compress&dpr=1&h=750&w=1260" alt="Lumora creative workspace" loading="lazy">
-        <img src="https://images.pexels.com/photos/29821870/pexels-photo-29821870/free-photo-of-elegant-wedding-invitation-flat-lay-with-accessories.jpeg?auto=compress&dpr=1&h=750&w=1260" alt="Invitation stationery" loading="lazy">
+        <img src="site-assets/sweet-bites-bakery.png" alt="Lumora creative workspace" loading="lazy">
+        <img src="site-assets/aaliyah-birthday-invitation.png" alt="Invitation stationery" loading="lazy">
       </div>
 
       <div class="about-copy">
@@ -1740,7 +1698,7 @@ button {
 
       <details class="faq-item">
         <summary>Are all products available?</summary>
-        <p>Some products are still in development. Items marked Coming soon are not yet available for purchase.</p>
+        <p>Our listed digital products and creative services are available to enquire about. Each listing displays its price or price range.</p>
       </details>
 
       <details class="faq-item">
