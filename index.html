@@ -1,0 +1,2954 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FADDEB">
+
+  <title>Lumora Studio | Make Room for Lovely Ideas</title>
+
+  <meta name="description" content="Explore Lumora Studio for beautiful learning resources, scholarship planners, business templates, digital invitations and creative design services.">
+  <meta name="author" content="Lumora Studio">
+  <meta name="robots" content="index, follow">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+
+    /* =====================================
+       01. LUMORA BRAND COLOURS
+    ===================================== */
+
+    :root {
+      --baby-pink: #FADDEB;
+      --cotton-pink: #FCEAF2;
+      --cream: #FFF9F2;
+      --white: #FFFFFF;
+      --beige: #EDE1D5;
+      --baby-brown: #CBB6A4;
+      --soft-brown: #BDA795;
+      --pink-accent: #D9A9BA;
+      --lavender: #E9E0F5;
+      --powder-blue: #E1ECF6;
+
+      --text: #796B63;
+      --muted: #A49388;
+
+      --heading: "Fredoka", sans-serif;
+      --body: "Nunito", sans-serif;
+      --handwriting: "Caveat", cursive;
+
+      --round: 25px;
+      --shadow: 0 15px 40px rgba(160, 128, 117, .12);
+      --small-shadow: 0 7px 22px rgba(160, 128, 117, .09);
+      --border: 1px solid rgba(189, 167, 149, .22);
+    }
+
+
+    /* =====================================
+       02. GENERAL STYLING
+    ===================================== */
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 100px;
+    }
+
+    body {
+      background: var(--cream);
+      color: var(--text);
+      font-family: var(--body);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    ::selection {
+      background: var(--baby-pink);
+      color: var(--text);
+    }
+
+    .container {
+      width: min(1160px, calc(100% - 44px));
+      margin: 0 auto;
+    }
+
+    .section {
+      padding: 100px 0;
+    }
+
+    .center {
+      text-align: center;
+    }
+
+    .eyebrow {
+      color: var(--pink-accent);
+      text-transform: uppercase;
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: 3px;
+      margin-bottom: 13px;
+    }
+
+    .section-title {
+      font-family: var(--heading);
+      font-size: clamp(36px, 5vw, 56px);
+      line-height: 1.12;
+      font-weight: 600;
+    }
+
+    .section-title span {
+      color: var(--pink-accent);
+    }
+
+    .section-subtitle {
+      max-width: 570px;
+      margin: 17px auto 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .script {
+      font-family: var(--handwriting);
+      color: var(--soft-brown);
+      font-size: 27px;
+    }
+
+
+    /* =====================================
+       03. BUTTONS
+    ===================================== */
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 13px 23px;
+      border-radius: 50px;
+      border: 1px solid transparent;
+      font-size: 12px;
+      font-weight: 900;
+      transition: .3s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+    }
+
+    .btn-pink {
+      background: var(--baby-pink);
+      color: #806A65;
+    }
+
+    .btn-brown {
+      background: var(--baby-brown);
+      color: white;
+    }
+
+    .btn-white {
+      background: white;
+      border-color: var(--border);
+      color: var(--text);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border-color: var(--baby-brown);
+      color: var(--text);
+    }
+
+
+    /* =====================================
+       04. ANNOUNCEMENT BAR
+    ===================================== */
+
+    .announcement {
+      padding: 9px 15px;
+      text-align: center;
+      background: var(--baby-pink);
+      color: #927A76;
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: 1.5px;
+    }
+
+
+    /* =====================================
+       05. NAVIGATION
+    ===================================== */
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 249, 242, .94);
+      backdrop-filter: blur(16px);
+      border-bottom: var(--border);
+    }
+
+    .nav-inner {
+      min-height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .logo-symbol {
+      height: 40px;
+      width: 40px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--baby-pink);
+      color: white;
+      font-size: 24px;
+    }
+
+    .logo-name {
+      font-family: var(--heading);
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: -.8px;
+    }
+
+    .logo-name span {
+      color: var(--pink-accent);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .nav-links a {
+      font-size: 12px;
+      font-weight: 800;
+      transition: color .2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--pink-accent);
+    }
+
+    .nav-links .contact-link {
+      padding: 11px 18px;
+      border-radius: 30px;
+      background: var(--baby-pink);
+      color: var(--text);
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      background: var(--baby-pink);
+      color: var(--text);
+      border: none;
+      border-radius: 50%;
+      font-size: 22px;
+    }
+
+
+    /* =====================================
+       06. HERO SECTION
+    ===================================== */
+
+    .hero {
+      position: relative;
+      padding: 80px 0 85px;
+      overflow: hidden;
+
+      background:
+        radial-gradient(circle at 5% 15%, #FCEAF2 0%, transparent 30%),
+        radial-gradient(circle at 90% 90%, #EDE1D5 0%, transparent 30%),
+        var(--cream);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 65px;
+    }
+
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 15px;
+      background: white;
+      border-radius: 40px;
+      color: #AC8F92;
+      font-size: 10px;
+      font-weight: 900;
+      margin-bottom: 24px;
+      box-shadow: var(--small-shadow);
+    }
+
+    .hero h1 {
+      max-width: 580px;
+      font-family: var(--heading);
+      font-size: clamp(56px, 7vw, 82px);
+      line-height: .99;
+      letter-spacing: -2px;
+      font-weight: 600;
+    }
+
+    .hero h1 span {
+      color: var(--pink-accent);
+    }
+
+    .hero-text {
+      max-width: 480px;
+      margin: 25px 0;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.95;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
+    }
+
+    .hero-signature {
+      margin-top: 28px;
+      font-family: var(--handwriting);
+      font-size: 24px;
+      color: var(--soft-brown);
+    }
+
+    .hero-visual {
+      position: relative;
+      min-height: 475px;
+    }
+
+    .hero-main-image {
+      position: absolute;
+      top: 18px;
+      right: 0;
+      width: 80%;
+      height: 425px;
+      object-fit: cover;
+      border-radius: 160px 160px 25px 25px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-float {
+      position: absolute;
+      z-index: 2;
+      bottom: 32px;
+      left: -15px;
+      width: 185px;
+      height: 210px;
+      object-fit: cover;
+      border: 8px solid var(--cream);
+      border-radius: 17px;
+      box-shadow: var(--shadow);
+      transform: rotate(-7deg);
+    }
+
+    .hero-label {
+      position: absolute;
+      z-index: 3;
+      top: 48px;
+      left: 0;
+      padding: 13px 18px;
+      background: white;
+      border-radius: 30px;
+      box-shadow: var(--shadow);
+      font-family: var(--handwriting);
+      font-size: 22px;
+      transform: rotate(-5deg);
+    }
+
+    .hero-sparkle {
+      position: absolute;
+      z-index: 3;
+      right: -5px;
+      bottom: 23px;
+      font-size: 38px;
+      color: var(--pink-accent);
+    }
+
+
+    /* =====================================
+       07. BRAND MESSAGE
+    ===================================== */
+
+    .brand-strip {
+      padding: 20px;
+      background: var(--cotton-pink);
+    }
+
+    .brand-strip-inner {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px 30px;
+    }
+
+    .brand-strip p {
+      font-family: var(--handwriting);
+      font-size: 26px;
+      color: #9F8581;
+    }
+
+
+    /* =====================================
+       08. COLLECTIONS
+    ===================================== */
+
+    .collections {
+      background: var(--cream);
+    }
+
+    .collection-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+      margin-top: 53px;
+    }
+
+    .collection-card {
+      overflow: hidden;
+      background: white;
+      border-radius: var(--round);
+      border: var(--border);
+      box-shadow: var(--small-shadow);
+      transition: .35s ease;
+    }
+
+    .collection-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow);
+    }
+
+    .collection-image {
+      position: relative;
+      height: 290px;
+      overflow: hidden;
+      background: var(--beige);
+    }
+
+    .collection-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .6s ease;
+    }
+
+    .collection-card:hover .collection-image img {
+      transform: scale(1.06);
+    }
+
+    .image-pill {
+      position: absolute;
+      top: 17px;
+      left: 17px;
+      padding: 8px 15px;
+      border-radius: 40px;
+      background: rgba(255, 255, 255, .92);
+      color: #927A76;
+      font-size: 9px;
+      letter-spacing: 1.2px;
+      font-weight: 900;
+    }
+
+    .collection-info {
+      padding: 27px 29px 30px;
+    }
+
+    .collection-number {
+      color: var(--pink-accent);
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: 2px;
+    }
+
+    .collection-info h3 {
+      margin: 9px 0;
+      font-family: var(--heading);
+      font-size: 29px;
+      font-weight: 600;
+    }
+
+    .collection-info p {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.9;
+    }
+
+    .text-link {
+      display: inline-flex;
+      gap: 8px;
+      align-items: center;
+      margin-top: 18px;
+      color: #B28C91;
+      font-size: 12px;
+      font-weight: 900;
+      transition: gap .2s;
+    }
+
+    .text-link:hover {
+      gap: 15px;
+    }
+
+
+    /* =====================================
+       09. SHOP
+    ===================================== */
+
+    .shop {
+      background: #FFF2F5;
+    }
+
+    .shop-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 20px;
+    }
+
+    .shop-header .section-subtitle {
+      margin-left: 0;
+    }
+
+    .shop-note {
+      padding: 12px 17px;
+      border-radius: 30px;
+      background: white;
+      color: #A78A89;
+      font-size: 10px;
+      font-weight: 900;
+      white-space: nowrap;
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 35px 0 28px;
+    }
+
+    .filter-btn {
+      padding: 10px 18px;
+      background: white;
+      border: 1px solid rgba(189, 167, 149, .23);
+      border-radius: 40px;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 900;
+      transition: .2s;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--baby-pink);
+      color: var(--text);
+      border-color: var(--baby-pink);
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .product-card {
+      overflow: hidden;
+      border-radius: 21px;
+      background: white;
+      border: var(--border);
+      box-shadow: var(--small-shadow);
+      transition: .3s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow);
+    }
+
+    .product-card[hidden] {
+      display: none;
+    }
+
+    .product-photo {
+      height: 230px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .product-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .5s;
+    }
+
+    .product-card:hover .product-photo img {
+      transform: scale(1.06);
+    }
+
+    .product-label {
+      position: absolute;
+      left: 13px;
+      top: 13px;
+      padding: 7px 12px;
+      border-radius: 40px;
+      background: white;
+      color: #987E7B;
+      font-size: 9px;
+      font-weight: 900;
+    }
+
+    .product-details {
+      padding: 20px;
+    }
+
+    .product-category {
+      color: var(--pink-accent);
+      font-size: 9px;
+      font-weight: 900;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .product-details h3 {
+      margin: 8px 0;
+      font-family: var(--heading);
+      font-size: 21px;
+      font-weight: 600;
+    }
+
+    .product-details p {
+      min-height: 55px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    .product-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-top: 17px;
+    }
+
+    .product-status {
+      color: #A68D85;
+      font-size: 10px;
+      font-weight: 900;
+    }
+
+    .product-button {
+      border: 0;
+      border-radius: 30px;
+      background: var(--baby-pink);
+      color: var(--text);
+      padding: 9px 14px;
+      font-size: 10px;
+      font-weight: 900;
+    }
+
+    .shop-footer {
+      text-align: center;
+      margin-top: 35px;
+    }
+
+
+    /* =====================================
+       10. CREATIVE SERVICES
+    ===================================== */
+
+    .creative {
+      background: var(--cream);
+    }
+
+    .creative-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 65px;
+      margin-top: 45px;
+    }
+
+    .creative-gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .creative-gallery img {
+      height: 220px;
+      object-fit: cover;
+      border-radius: 20px;
+      box-shadow: var(--small-shadow);
+    }
+
+    .creative-gallery img:nth-child(2) {
+      margin-top: 35px;
+    }
+
+    .creative-gallery img:nth-child(3) {
+      height: 185px;
+      margin-top: -35px;
+    }
+
+    .creative-gallery img:nth-child(4) {
+      height: 185px;
+    }
+
+    .creative-copy h2 {
+      font-family: var(--heading);
+      font-size: 44px;
+      line-height: 1.12;
+    }
+
+    .creative-copy h2 span {
+      color: var(--pink-accent);
+    }
+
+    .creative-copy > p {
+      margin: 17px 0 25px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .services-list {
+      display: grid;
+      gap: 17px;
+      margin-bottom: 29px;
+    }
+
+    .service {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+    }
+
+    .service-icon {
+      width: 43px;
+      height: 43px;
+      display: grid;
+      place-items: center;
+      border-radius: 15px;
+      background: var(--cotton-pink);
+      font-size: 19px;
+    }
+
+    .service h4 {
+      font-family: var(--heading);
+      font-size: 17px;
+      font-weight: 500;
+    }
+
+    .service p {
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+
+    /* =====================================
+       11. WHY LUMORA
+    ===================================== */
+
+    .why {
+      background: var(--cotton-pink);
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-top: 42px;
+    }
+
+    .why-card {
+      padding: 30px 24px;
+      border-radius: 22px;
+      background: white;
+      border: 1px solid rgba(189, 167, 149, .12);
+      text-align: center;
+      transition: .3s;
+    }
+
+    .why-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow);
+    }
+
+    .why-icon {
+      width: 58px;
+      height: 58px;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 15px;
+      border-radius: 19px;
+      background: var(--beige);
+      font-size: 24px;
+    }
+
+    .why-card h3 {
+      font-family: var(--heading);
+      font-size: 20px;
+      margin-bottom: 8px;
+    }
+
+    .why-card p {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+
+    /* =====================================
+       12. ABOUT
+    ===================================== */
+
+    .about {
+      background: var(--cream);
+    }
+
+    .about-box {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      align-items: center;
+      gap: 55px;
+      padding: 48px;
+      border-radius: 30px;
+      background: #F1E7DD;
+    }
+
+    .about-picture {
+      position: relative;
+      height: 370px;
+    }
+
+    .about-picture img {
+      position: absolute;
+      width: 83%;
+      height: 320px;
+      object-fit: cover;
+      border-radius: 22px;
+      box-shadow: var(--shadow);
+      top: 0;
+      left: 0;
+    }
+
+    .about-picture img:last-child {
+      width: 48%;
+      height: 165px;
+      top: 205px;
+      left: 52%;
+      border: 7px solid #F1E7DD;
+      transform: rotate(5deg);
+    }
+
+    .about-copy h2 {
+      font-family: var(--heading);
+      font-size: 43px;
+      line-height: 1.12;
+    }
+
+    .about-copy h2 span {
+      color: var(--pink-accent);
+    }
+
+    .about-copy p {
+      margin-top: 17px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.9;
+    }
+
+    .about-signature {
+      margin-top: 18px;
+      font-family: var(--handwriting);
+      font-size: 29px;
+      color: var(--soft-brown);
+    }
+
+
+    /* =====================================
+       13. FAQ
+    ===================================== */
+
+    .faq {
+      background: #FBF0F1;
+    }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      gap: 65px;
+      margin-top: 42px;
+    }
+
+    .faq-intro h2 {
+      font-family: var(--heading);
+      font-size: 43px;
+      line-height: 1.12;
+    }
+
+    .faq-intro h2 span {
+      color: var(--pink-accent);
+    }
+
+    .faq-intro p {
+      margin-top: 15px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .faq-item {
+      padding: 19px 22px;
+      border: var(--border);
+      border-radius: 17px;
+      background: white;
+    }
+
+    .faq-item summary {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      cursor: pointer;
+      list-style: none;
+      font-family: var(--heading);
+      font-size: 17px;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-item summary::after {
+      content: "+";
+      color: var(--pink-accent);
+      font-size: 22px;
+    }
+
+    .faq-item[open] summary::after {
+      content: "−";
+    }
+
+    .faq-item p {
+      padding-top: 12px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.85;
+    }
+
+
+    /* =====================================
+       14. CONTACT
+    ===================================== */
+
+    .contact {
+      background: var(--cream);
+    }
+
+    .contact-box {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      padding: 50px;
+      border-radius: 30px;
+      background: white;
+      border: var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    .contact-copy h2 {
+      font-family: var(--heading);
+      font-size: 46px;
+      line-height: 1.1;
+    }
+
+    .contact-copy h2 span {
+      color: var(--pink-accent);
+    }
+
+    .contact-copy > p {
+      margin: 17px 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .contact-small {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 20px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .contact-small span {
+      width: 39px;
+      height: 39px;
+      display: grid;
+      place-items: center;
+      border-radius: 13px;
+      background: var(--cotton-pink);
+      font-size: 18px;
+    }
+
+    .contact-form {
+      display: grid;
+      gap: 14px;
+    }
+
+    .field label {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 11px;
+      font-weight: 900;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      display: block;
+      width: 100%;
+      padding: 13px 15px;
+      border-radius: 12px;
+      border: 1px solid rgba(189, 167, 149, .28);
+      outline: none;
+      background: #FFFCF9;
+      color: var(--text);
+      font-family: var(--body);
+      font-size: 12px;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      border-color: var(--pink-accent);
+      box-shadow: 0 0 0 3px rgba(250, 221, 235, .55);
+    }
+
+    .field textarea {
+      min-height: 115px;
+      resize: vertical;
+    }
+
+    .form-message {
+      color: #A17F83;
+      font-size: 11px;
+      min-height: 25px;
+    }
+
+
+    /* =====================================
+       15. FOOTER
+    ===================================== */
+
+    .closing {
+      padding: 25px;
+      text-align: center;
+      background: var(--baby-pink);
+      font-family: var(--handwriting);
+      font-size: 27px;
+      color: #927A76;
+    }
+
+    .footer {
+      padding: 55px 0 20px;
+      background: #F0E6DC;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 35px;
+      padding-bottom: 40px;
+    }
+
+    .footer-brand p {
+      max-width: 250px;
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .footer-column h3 {
+      margin-bottom: 14px;
+      font-family: var(--heading);
+      font-size: 18px;
+    }
+
+    .footer-column a {
+      display: block;
+      margin: 9px 0;
+      width: fit-content;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .footer-column a:hover {
+      color: var(--pink-accent);
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(189, 167, 149, .22);
+      color: var(--muted);
+      font-size: 10px;
+    }
+
+
+    /* =====================================
+       16. RESPONSIVE DESIGN
+    ===================================== */
+
+    @media (max-width: 900px) {
+
+      .hero-grid {
+        gap: 30px;
+      }
+
+      .nav-links {
+        gap: 12px;
+      }
+
+      .creative-grid {
+        gap: 35px;
+      }
+
+      .about-box,
+      .contact-box {
+        padding: 30px;
+        gap: 30px;
+      }
+
+    }
+
+
+    @media (max-width: 700px) {
+
+      .container {
+        width: calc(100% - 34px);
+      }
+
+      .section {
+        padding: 75px 0;
+      }
+
+      .nav-inner {
+        min-height: 72px;
+      }
+
+      .logo-name {
+        font-size: 24px;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        padding: 16px 25px 24px;
+        background: var(--cream);
+        box-shadow: var(--shadow);
+        border-bottom: var(--border);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .nav-links a {
+        padding: 13px 4px;
+        border-bottom: var(--border);
+        font-size: 13px;
+      }
+
+      .nav-links .contact-link {
+        margin-top: 10px;
+        text-align: center;
+        border-bottom: 0;
+      }
+
+      .hero {
+        padding: 55px 0;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+
+      .hero h1 {
+        font-size: clamp(54px, 13vw, 76px);
+      }
+
+      .hero-text {
+        font-size: 13px;
+      }
+
+      .hero-visual {
+        min-height: 390px;
+        margin-top: 10px;
+      }
+
+      .hero-main-image {
+        height: 345px;
+        width: 82%;
+      }
+
+      .hero-float {
+        height: 170px;
+        width: 145px;
+      }
+
+      .hero-label {
+        top: 45px;
+      }
+
+      .brand-strip-inner {
+        gap: 8px 15px;
+      }
+
+      .brand-strip p {
+        font-size: 21px;
+      }
+
+      .section-title {
+        font-size: 40px;
+      }
+
+      .collection-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin-top: 35px;
+      }
+
+      .collection-image {
+        height: 245px;
+      }
+
+      .collection-info {
+        padding: 22px;
+      }
+
+      .collection-info h3 {
+        font-size: 25px;
+      }
+
+      .shop-header {
+        display: block;
+      }
+
+      .shop-note {
+        display: inline-block;
+        margin-top: 17px;
+      }
+
+      .products {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .product-photo {
+        height: 175px;
+      }
+
+      .product-details {
+        padding: 13px;
+      }
+
+      .product-details h3 {
+        font-size: 17px;
+      }
+
+      .product-details p {
+        min-height: 80px;
+        font-size: 11px;
+      }
+
+      .product-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .creative-grid,
+      .about-box,
+      .faq-grid,
+      .contact-box {
+        grid-template-columns: 1fr;
+      }
+
+      .creative-gallery img {
+        height: 170px;
+      }
+
+      .creative-gallery img:nth-child(3),
+      .creative-gallery img:nth-child(4) {
+        height: 145px;
+      }
+
+      .creative-copy h2,
+      .about-copy h2,
+      .faq-intro h2,
+      .contact-copy h2 {
+        font-size: 37px;
+      }
+
+      .why-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about-box,
+      .contact-box {
+        padding: 23px;
+      }
+
+      .about-picture {
+        height: 300px;
+      }
+
+      .about-picture img {
+        height: 255px;
+      }
+
+      .about-picture img:last-child {
+        top: 170px;
+        height: 130px;
+      }
+
+      .faq-grid {
+        gap: 28px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 27px 15px;
+      }
+
+    }
+
+
+    @media (max-width: 390px) {
+
+      .products {
+        grid-template-columns: 1fr;
+      }
+
+      .product-photo {
+        height: 220px;
+      }
+
+    }
+
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+      }
+    }
+
+  </style>
+</head>
+
+
+<body>
+
+
+  <!-- =====================================
+       ANNOUNCEMENT
+  ====================================== -->
+
+  <div class="announcement">
+    ✿  WELCOME TO OUR LITTLE CORNER OF CREATIVITY  ✿
+  </div>
+
+
+
+  <!-- =====================================
+       NAVIGATION
+  ====================================== -->
+
+  <header class="header">
+
+    <div class="container nav-inner">
+
+      <a href="#home" class="logo">
+        <span class="logo-symbol">✿</span>
+        <span class="logo-name">Lumora <span>Studio</span></span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open menu"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+
+        <a href="#home">Home</a>
+        <a href="#collections">Collections</a>
+        <a href="#shop">Shop</a>
+        <a href="#creative">Creative</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQs</a>
+        <a href="#contact" class="contact-link">Let's talk ♡</a>
+
+      </nav>
+
+    </div>
+
+  </header>
+
+
+
+  <main>
+
+
+    <!-- =====================================
+         HERO
+    ====================================== -->
+
+    <section class="hero" id="home">
+
+      <div class="container hero-grid">
+
+        <div>
+
+          <div class="hero-tag">
+            ✦ A CREATIVE LITTLE SPACE
+          </div>
+
+          <h1>
+            Make room for
+            <span>lovely ideas.</span>
+          </h1>
+
+          <p class="hero-text">
+            Digital resources, beautiful designs and
+            thoughtful creative support for everything
+            you're learning, building and celebrating.
+
+            Welcome to Lumora Studio!
+          </p>
+
+          <div class="hero-actions">
+
+            <a href="#collections" class="btn btn-pink">
+              Explore Lumora ↗
+            </a>
+
+            <a href="#about" class="btn btn-outline">
+              Our little story
+            </a>
+
+          </div>
+
+          <p class="hero-signature">
+            little ideas, made lovely ♡
+          </p>
+
+        </div>
+
+
+        <div class="hero-visual">
+
+          <img
+            class="hero-main-image"
+            src="https://images.pexels.com/photos/29765795/pexels-photo-29765795/free-photo-of-stylish-pink-office-desk-flat-lay-with-stationery.jpeg?auto=compress&dpr=1&h=750&w=1260"
+            alt="Pastel pink creative workspace with stationery and flowers"
+            fetchpriority="high"
+          >
+
+          <img
+            class="hero-float"
+            src="https://images.pexels.com/photos/11650477/pexels-photo-11650477.jpeg?auto=compress&dpr=1&h=750&w=1260"
+            alt="Beautiful stationery and floral creative arrangement"
+            loading="lazy"
+          >
+
+          <div class="hero-label">
+            made with love ✿
+          </div>
+
+          <span class="hero-sparkle">✧</span>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =====================================
+         BRAND STRIP
+    ====================================== -->
+
+    <section class="brand-strip">
+
+      <div class="container brand-strip-inner">
+        <p>Learn something new.</p>
+        <p>✿</p>
+        <p>Create something lovely.</p>
+        <p>✿</p>
+        <p>Celebrate every moment.</p>
+      </div>
+
+    </section>
+
+
+
+    <!-- =====================================
+         COLLECTIONS
+    ====================================== -->
+
+    <section class="section collections" id="collections">
+
+      <div class="container">
+
+        <div class="center">
+
+          <p class="eyebrow">EXPLORE OUR LITTLE WORLD</p>
+
+          <h2 class="section-title">
+            Four corners, <span>one Lumora.</span>
+          </h2>
+
+          <p class="section-subtitle">
+            Discover the different sides of Lumora.
+            From learning and planning to creating and
+            celebrating, there's a little something here
+            for every kind of idea.
+          </p>
+
+        </div>
+
+
+        <div class="collection-grid">
+
+
+          <!-- LANGUAGES -->
+
+          <article class="collection-card">
+
+            <div class="collection-image">
+
+              <img
+                src="https://images.pexels.com/photos/5721954/pexels-photo-5721954.jpeg?auto=compress&dpr=1&h=750&w=1260"
+                alt="Korean language notebook on a sunlit wooden desk"
+                loading="lazy"
+              >
+
+              <span class="image-pill">01 / LEARN</span>
+
+            </div>
+
+            <div class="collection-info">
+
+              <span class="collection-number">
+                LUMORA 001
+              </span>
+
+              <h3>Lumora Languages</h3>
+
+              <p>
+                Vocabulary workbooks, language-learning
+                guides, flashcards and beginner-friendly
+                resources to make learning a new language
+                easier and more enjoyable.
+              </p>
+
+              <a
+                href="#shop"
+                class="text-link"
+                data-category-link="languages"
+              >
+                Explore Languages →
+              </a>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- SCHOLAR -->
+
+          <article class="collection-card">
+
+            <div class="collection-image">
+
+              <img
+                src="https://images.pexels.com/photos/5905439/pexels-photo-5905439.jpeg?auto=compress&dpr=1&h=750&w=1260"
+                alt="Student notebook and study materials on a desk"
+                loading="lazy"
+              >
+
+              <span class="image-pill">02 / PLAN</span>
+
+            </div>
+
+            <div class="collection-info">
+
+              <span class="collection-number">
+                LUMORA 002
+              </span>
+
+              <h3>Lumora Scholar</h3>
+
+              <p>
+                Scholarship planners, university trackers,
+                student organisation tools and practical
+                resources for your next academic chapter.
+              </p>
+
+              <a
+                href="#shop"
+                class="text-link"
+                data-category-link="scholar"
+              >
+                Explore Scholar →
+              </a>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- BUSINESS -->
+
+          <article class="collection-card">
+
+            <div class="collection-image">
+
+              <img
+                src="https://images.pexels.com/photos/29765795/pexels-photo-29765795/free-photo-of-stylish-pink-office-desk-flat-lay-with-stationery.jpeg?auto=compress&dpr=1&h=750&w=1260"
+                alt="Pink creative workspace with stationery and flowers"
+                loading="lazy"
+              >
+
+              <span class="image-pill">03 / BUILD</span>
+
+            </div>
+
+            <div class="collection-info">
+
+              <span class="collection-number">
+                LUMORA 003
+              </span>
+
+              <h3>Lumora Business</h3>
+
+              <p>
+                Social media templates, content planners,
+                business organisation tools and resources
+                for small businesses and creators.
+              </p>
+
+              <a
+                href="#shop"
+                class="text-link"
+                data-category-link="business"
+              >
+                Explore Business →
+              </a>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- INVITES -->
+
+          <article class="collection-card">
+
+            <div class="collection-image">
+
+              <img
+                src="https://images.pexels.com/photos/29821870/pexels-photo-29821870/free-photo-of-elegant-wedding-invitation-flat-lay-with-accessories.jpeg?auto=compress&dpr=1&h=750&w=1260"
+                alt="Pink wedding invitations and elegant stationery"
+                loading="lazy"
+              >
+
+              <span class="image-pill">04 / CELEBRATE</span>
+
+            </div>
+
+            <div class="collection-info">
+
+              <span class="collection-number">
+                LUMORA 004
+              </span>
+
+              <h3>Lumora Invites</h3>
+
+              <p>
+                Digital birthday invitations, wedding
+                stationery, graduation designs and
+                personalised event graphics.
+              </p>
+
+              <a
+                href="#shop"
+                class="text-link"
+                data-category-link="invites"
+              >
+                Explore Invites →
+              </a>
+
+            </div>
+
+          </article>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =====================================
+         THE SHOP
+    ====================================== -->
+
+    <section class="section shop" id="shop">
+
+      <div class="container">
+
+        <div class="shop-header">
+
+          <div>
+
+            <p class="eyebrow">THE LUMORA SHOP</p>
+
+            <h2 class="section-title">
+              A little something <span>for you.</span>
+            </h2>
+
+            <p class="section-subtitle">
+              Explore some of the digital products and
+              resources we're developing for our community.
+            </p>
+
+          </div>
+
+          <div class="shop-note">
+            ♡ NEW THINGS IN THE WORKS
+          </div>
+
+        </div>
+
+
+        <!-- FILTERS -->
+
+        <div class="filters">
+
+          <button class="filter-btn active" data-filter="all">
+            Everything
+          </button>
+
+          <button class="filter-btn" data-filter="languages">
+            Languages
+          </button>
+
+          <button class="filter-btn" data-filter="scholar">
+            Scholar
+          </button>
+
+          <button class="filter-btn" data-filter="business">
+            Business
+          </button>
+
+          <button class="filter-btn" data-filter="invites">
+            Invites
+          </button>
+
+        </div>
+
+
+        <!-- PRODUCT GRID -->
+
+        <div class="products">
+
+
+          <article class="product-card" data-category="languages">
+
+            <div class="product-photo">
+
+              <img
+                src="https://images.pexels.com/photos/5721954/pexels-photo-5721954.jpeg?auto=compress&dpr=1&h=750&w=1260"
+                alt="Korean language study notebook"
+                loading="lazy"
+              >
+
+              <span class="product-label">LANGUAGES</span>
+
+            </div>
+
+            <div class="product-details">
+
+              <span class="product-category">
+                LUMORA LANGUAGES
+              </span>
+
+              <h3>Korean Beginner Workbook</h3>
+
+              <p>
+                An introductory learning resource
+                for Korean vocabulary, reading and
+                beginner practice.
+              </p>
+
+              <div class="product-bottom">
+
+                <span class="product-status">
+                  Coming soon
+                </span>
+
+                <button
+                  class="product-button"
+                  data-product="Korean Beginner Workbook"
+                >
+                  Enquire ♡
+                </button>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+
+          <article class="product-card" data-category="scholar">
+
+            <div class="product-photo">
+
+              <img
+                src="https://images.pexels.com/photos/5905439/pexels-photo-5905439.jpeg?auto=compress&dpr=1&h=750&w=1260"
+                alt="Student planning and writing in a notebook"
+                loading="lazy"
+              >
+
+              <span class="product-label">SCHOLAR</span>
+
+            </div>
+
+            <div class="product-details">
+
+              <span class="product-category">
+                LUMORA SCHOLAR
+              </span>
+
+              <h3>Scholarship Planner</h3>
+
+              <p>
+                Organise university research,
+                applications, documents and
+                important deadlines.
+              </p>
+
+              <div class="product-bottom">
+
+                <span class="product-status">
+                  Coming soon
+                </span>
+
+                <button
+                  class="product-button"
+                  data-product="Scholarship Planner"
+                >
+                  Enquire ♡
+                </button>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+
+          <article class="product-card" data-category="business">
+
+            <div class="product-photo">
+
+              <img
+                src="https://images.pexels.com/photos/6483627/pexels-photo-6483627.jpeg?auto=compress&dpr=1&h=750&w=1260"
+                alt="Digital marketing laptop workspace"
+                loading="lazy"
+              >
+
+              <span class="product-label">BUSINESS</span>
+
+            </div>
+
+            <div class="product-details">
+
+              <span class="product-category">
+                LUMORA BUSINESS
+              </span>
+
+              <h3>Social Media Template Pack</h3>
+
+              <p>
+                Editable promotional posts,
+                product showcases and story
+                templates for small businesses.
+              </p>
+
+              <div class="product-bottom">
+
+                <span class="product-status">
+                  Coming soon
+                </span>
+
+                <button
+                  class="product-button"
+                  data-product="Social Media Template Pack"
+                >
+                  Enquire ♡
+                </button>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+
+          <article class="product-card" data-category="invites">
+
+            <div class="product-photo">
+
+              <img
+                src="https://images.pexels.com/photos/29821870/pexels-photo-29821870/free-photo-of-elegant-wedding-invitation-flat-lay-with-accessories.jpeg?auto=compress&dpr=1&h=750&w=1260"
+                alt="Elegant invitation stationery"
+                loading="lazy"
+              >
+
+              <span class="product-label">INVITES</span>
+
+            </div>
+
+            <div class="product-details">
+
+              <span class="product-category">
+                LUMORA INVITES
+              </span>
+
+              <h3>Birthday Invitation</h3>
+
+              <p>
+                A beautiful digital invitation
+                for birthdays and special
+                celebrations.
+              </p>
+
+              <div class="product-bottom">
+
+                <span class="product-status">
+                  Coming soon
+                </span>
+
+                <button
+                  class="product-button"
+                  data-product="Birthday Invitation"
+                >
+                  Enquire ♡
+                </button>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+
+          <article class="product-card" data-category="scholar">
+
+            <div class="product-photo">
+
+              <img
+                src="https://images.pexels.com/photos/11650477/pexels-photo-11650477.jpeg?auto=compress&dpr=1&h=750&w=1260"
+                alt="Study and stationery flat lay"
+                loading="lazy"
+              >
+
+              <span class="product-label">SCHOLAR</span>
+
+            </div>
+
+            <div class="product-details">
+
+              <span class="product-category">
+                LUMORA SCHOLAR
+              </span>
+
+              <h3>Student Study Planner</h3>
+
+              <p>
+                Plan study sessions, revision,
+                assignments and academic
+                activities in one place.
+              </p>
+
+              <div class="product-bottom">
+
+                <span class="product-status">
+                  Coming soon
+                </span>
+
+                <button
+                  class="product-button"
+                  data-product="Student Study Planner"
+                >
+                  Enquire ♡
+                </button>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+
+          <article class="product-card" data-category="business">
+
+            <div class="product-photo">
+
+              <img
+                src="https://images.pexels.com/photos/8970681/pexels-photo-8970681.jpeg?auto=compress&dpr=1&h=750&w=1260"
+                alt="Small business organisation workspace"
+                loading="lazy"
+              >
+
+              <span class="product-label">BUSINESS</span>
+
+            </div>
+
+            <div class="product-details">
+
+              <span class="product-category">
+                LUMORA BUSINESS
+              </span>
+
+              <h3>Small Business Planner</h3>
+
+              <p>
+                Helpful planning tools for
+                content, customer orders and
+                everyday business tasks.
+              </p>
+
+              <div class="product-bottom">
+
+                <span class="product-status">
+                  Coming soon
+                </span>
+
+                <button
+                  class="product-button"
+                  data-product="Small Business Planner"
+                >
+                  Enquire ♡
+                </button>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+        </div>
+
+
+        <div class="shop-footer">
+          <p class="script">More lovely things are on the way. ✿</p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =====================================
+         CREATIVE SERVICES
+    ====================================== -->
+
+    <section class="section creative" id="creative">
+
+      <div class="container creative-grid">
+
+
+        <div class="creative-gallery">
+
+          <img
+            src="https://images.pexels.com/photos/29765795/pexels-photo-29765795/free-photo-of-stylish-pink-office-desk-flat-lay-with-stationery.jpeg?auto=compress&dpr=1&h=750&w=1260"
+            alt="Pink creative workspace"
+            loading="lazy"
+          >
+
+          <img
+            src="https://images.pexels.com/photos/29821870/pexels-photo-29821870/free-photo-of-elegant-wedding-invitation-flat-lay-with-accessories.jpeg?auto=compress&dpr=1&h=750&w=1260"
+            alt="Digital invitation stationery"
+            loading="lazy"
+          >
+
+          <img
+            src="https://images.pexels.com/photos/6483627/pexels-photo-6483627.jpeg?auto=compress&dpr=1&h=750&w=1260"
+            alt="Digital marketing workspace"
+            loading="lazy"
+          >
+
+          <img
+            src="https://images.pexels.com/photos/11650477/pexels-photo-11650477.jpeg?auto=compress&dpr=1&h=750&w=1260"
+            alt="Stationery and creative materials"
+            loading="lazy"
+          >
+
+        </div>
+
+
+        <div class="creative-copy">
+
+          <p class="eyebrow">YOUR IDEA, OUR CREATIVE TOUCH</p>
+
+          <h2>
+            Meet Lumora <span>Creative.</span>
+          </h2>
+
+          <p>
+            Have an idea that needs a little creative magic?
+            Our custom design services help bring your
+            ideas to life with thoughtful designs
+            made around your needs.
+          </p>
+
+
+          <div class="services-list">
+
+            <div class="service">
+              <div class="service-icon">🎀</div>
+              <div>
+                <h4>Promotional Flyers</h4>
+                <p>Business advertisements and announcements.</p>
+              </div>
+            </div>
+
+            <div class="service">
+              <div class="service-icon">💌</div>
+              <div>
+                <h4>Custom Invitations</h4>
+                <p>Personalised digital event invitations.</p>
+              </div>
+            </div>
+
+            <div class="service">
+              <div class="service-icon">🧁</div>
+              <div>
+                <h4>Social Media Designs</h4>
+                <p>Creative posts for businesses and creators.</p>
+              </div>
+            </div>
+
+            <div class="service">
+              <div class="service-icon">📑</div>
+              <div>
+                <h4>Presentations</h4>
+                <p>Organised and visually appealing slides.</p>
+              </div>
+            </div>
+
+          </div>
+
+
+          <a href="#contact" class="btn btn-pink">
+            Request a design ↗
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =====================================
+         WHY LUMORA
+    ====================================== -->
+
+    <section class="section why">
+
+      <div class="container">
+
+        <div class="center">
+
+          <p class="eyebrow">THE LUMORA DIFFERENCE</p>
+
+          <h2 class="section-title">
+            Thoughtful things, <span>beautifully made.</span>
+          </h2>
+
+          <p class="section-subtitle">
+            We believe that useful things can be beautiful
+            and beautiful things can be genuinely helpful.
+          </p>
+
+        </div>
+
+
+        <div class="why-grid">
+
+          <article class="why-card">
+
+            <div class="why-icon">♡</div>
+
+            <h3>Made with care</h3>
+
+            <p>
+              Every idea deserves thought,
+              attention and a little creativity.
+            </p>
+
+          </article>
+
+
+          <article class="why-card">
+
+            <div class="why-icon">✿</div>
+
+            <h3>Beautifully useful</h3>
+
+            <p>
+              A lovely design should be
+              practical, organised and easy to use.
+            </p>
+
+          </article>
+
+
+          <article class="why-card">
+
+            <div class="why-icon">✧</div>
+
+            <h3>Always growing</h3>
+
+            <p>
+              New ideas, new resources and
+              new ways to make everyday things easier.
+            </p>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =====================================
+         ABOUT
+    ====================================== -->
+
+    <section class="section about" id="about">
+
+      <div class="container">
+
+        <div class="about-box">
+
+
+          <div class="about-picture">
+
+            <img
+              src="https://images.pexels.com/photos/29765795/pexels-photo-29765795/free-photo-of-stylish-pink-office-desk-flat-lay-with-stationery.jpeg?auto=compress&dpr=1&h=750&w=1260"
+              alt="Lumora inspired creative workspace"
+              loading="lazy"
+            >
+
+            <img
+              src="https://images.pexels.com/photos/29821870/pexels-photo-29821870/free-photo-of-elegant-wedding-invitation-flat-lay-with-accessories.jpeg?auto=compress&dpr=1&h=750&w=1260"
+              alt="Invitation design stationery"
+              loading="lazy"
+            >
+
+          </div>
+
+
+          <div class="about-copy">
+
+            <p class="eyebrow">A LITTLE ABOUT LUMORA</p>
+
+            <h2>
+              A space where
+              <span>lovely ideas live.</span>
+            </h2>
+
+            <p>
+              Lumora Studio is a growing digital and
+              creative brand bringing together learning
+              resources, scholarship planning tools,
+              business templates, event invitations
+              and custom graphic design.
+            </p>
+
+            <p>
+              We believe that learning, building a business
+              and celebrating life's special moments should
+              feel a little more organised, inspiring
+              and beautiful.
+            </p>
+
+            <p>
+              We're building something meaningful
+              one idea and one thoughtful project at a time.
+            </p>
+
+            <div class="about-signature">
+              With love, Lumora ♡
+            </div>
+
+          </div>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =====================================
+         FAQ
+    ====================================== -->
+
+    <section class="section faq" id="faq">
+
+      <div class="container faq-grid">
+
+
+        <div class="faq-intro">
+
+          <p class="eyebrow">GOOD TO KNOW</p>
+
+          <h2>
+            A few little
+            <span>questions.</span>
+          </h2>
+
+          <p>
+            Curious about what we make?
+            Here are some answers to help you
+            get to know Lumora.
+          </p>
+
+        </div>
+
+
+        <div class="faq-list">
+
+          <details class="faq-item">
+            <summary>What is Lumora Studio?</summary>
+            <p>
+              Lumora Studio is a growing digital
+              creative brand offering learning materials,
+              planning resources, business templates,
+              digital invitations and custom design services.
+            </p>
+          </details>
+
+
+          <details class="faq-item">
+            <summary>Are all the products available?</summary>
+            <p>
+              Some products are currently in development.
+              Products marked Coming soon are not yet
+              available for purchase.
+            </p>
+          </details>
+
+
+          <details class="faq-item">
+            <summary>Can I request a custom design?</summary>
+            <p>
+              Yes! You can use our contact form to
+              describe the design you need, your
+              preferred style and other requirements.
+            </p>
+          </details>
+
+
+          <details class="faq-item">
+            <summary>Will the digital templates be editable?</summary>
+            <p>
+              Products that include editable Canva
+              templates will clearly state this
+              in their descriptions.
+            </p>
+          </details>
+
+
+          <details class="faq-item">
+            <summary>How do I contact Lumora?</summary>
+            <p>
+              Use our enquiry form below.
+              It will prepare an email using
+              your device's email application.
+            </p>
+          </details>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =====================================
+         CONTACT
+    ====================================== -->
+
+    <section class="section contact" id="contact">
+
+      <div class="container">
+
+        <div class="contact-box">
+
+
+          <div class="contact-copy">
+
+            <p class="eyebrow">LET'S CONNECT</p>
+
+            <h2>
+              Have something
+              <span>in mind?</span>
+            </h2>
+
+            <p>
+              Have an enquiry, a custom design request
+              or a question about one of our products?
+              Tell us what you're thinking.
+            </p>
+
+
+            <div class="contact-small">
+              <span>💌</span>
+              <div>
+    Email Lumora
+    <br>
+    <a href="mailto:lumorastudio.ng@gmail.com">
+      lumorastudio.ng@gmail.com
+    </a>
+  </div>
+            </div>
+
+
+            <div class="contact-small">
+              <span>✿</span>
+              <div>
+                Lumora Studio
+                <br>
+                <small>Lovely ideas, made with care.</small>
+              </div>
+            </div>
+
+          </div>
+
+
+          <form class="contact-form" id="contactForm">
+
+            <div class="field">
+              <label for="name">Your name</label>
+              <input
+                type="text"
+                id="name"
+                placeholder="Your name"
+                required
+              >
+            </div>
+
+
+            <div class="field">
+              <label for="email">Your email</label>
+              <input
+                type="email"
+                id="email"
+                placeholder="name@example.com"
+                required
+              >
+            </div>
+
+
+            <div class="field">
+              <label for="topic">What do you need?</label>
+
+              <select id="topic" required>
+
+                <option value="">Choose a category</option>
+                <option value="Custom flyer">Custom flyer</option>
+                <option value="Digital invitation">Digital invitation</option>
+                <option value="Social media designs">Social media designs</option>
+                <option value="Presentation design">Presentation design</option>
+                <option value="Lumora Languages">Lumora Languages</option>
+                <option value="Lumora Scholar">Lumora Scholar</option>
+                <option value="Lumora Business">Lumora Business</option>
+                <option value="Lumora Invites">Lumora Invites</option>
+                <option value="Other">Something else</option>
+
+              </select>
+
+            </div>
+
+
+            <div class="field">
+              <label for="message">Your message</label>
+
+              <textarea
+                id="message"
+                placeholder="Tell us what you have in mind..."
+                required
+              ></textarea>
+
+            </div>
+
+
+            <button type="submit" class="btn btn-brown">
+              Prepare my enquiry ↗
+            </button>
+
+            <p class="form-message" id="formMessage" aria-live="polite"></p>
+
+          </form>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+  </main>
+
+
+
+  <!-- =====================================
+       CLOSING MESSAGE
+  ====================================== -->
+
+  <section class="closing">
+    Thank you for visiting our little corner of the internet. ♡
+  </section>
+
+
+
+  <!-- =====================================
+       FOOTER
+  ====================================== -->
+
+  <footer class="footer">
+
+    <div class="container">
+
+
+      <div class="footer-grid">
+
+
+        <div class="footer-brand">
+
+          <a href="#home" class="logo">
+
+            <span class="logo-symbol">✿</span>
+
+            <span class="logo-name">
+              Lumora <span>Studio</span>
+            </span>
+
+          </a>
+
+          <p>
+            Beautiful digital resources, thoughtful
+            creative work and lovely ideas made with care.
+          </p>
+
+        </div>
+
+
+        <div class="footer-column">
+
+          <h3>Discover</h3>
+
+          <a href="#home">Home</a>
+          <a href="#collections">Collections</a>
+          <a href="#shop">Shop</a>
+          <a href="#about">About us</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+          <h3>Our world</h3>
+
+          <a href="#collections">Languages</a>
+          <a href="#collections">Scholar</a>
+          <a href="#collections">Business</a>
+          <a href="#collections">Invites</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+          <h3>Need anything?</h3>
+
+          <a href="#creative">Creative services</a>
+          <a href="#faq">FAQs</a>
+          <a href="#contact">Contact</a>
+
+        </div>
+
+
+      </div>
+
+
+      <div class="footer-bottom">
+
+        <p>
+          © <span id="year"></span> Lumora Studio.
+          All rights reserved.
+        </p>
+
+        <p>Made with ♡ and a little creativity.</p>
+
+      </div>
+
+
+    </div>
+
+  </footer>
+
+
+
+  <!-- =====================================
+       JAVASCRIPT
+  ====================================== -->
+
+  <script>
+
+
+    /* -------------------------------------
+       1. BUSINESS EMAIL
+
+       Replace this with the real Lumora
+       business email when ready.
+    ------------------------------------- */
+
+    const LUMORA_EMAIL = "ADD_YOUR_BUSINESS_EMAIL_HERE";
+
+
+    /* -------------------------------------
+       2. MOBILE MENU
+    ------------------------------------- */
+
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+
+    menuToggle.addEventListener("click", function () {
+
+      const opened = navLinks.classList.toggle("open");
+
+      menuToggle.textContent = opened ? "×" : "☰";
+
+      menuToggle.setAttribute("aria-expanded", String(opened));
+
+    });
+
+
+    navLinks.querySelectorAll("a").forEach(function (link) {
+
+      link.addEventListener("click", function () {
+
+        navLinks.classList.remove("open");
+
+        menuToggle.textContent = "☰";
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+      });
+
+    });
+
+
+
+    /* -------------------------------------
+       3. PRODUCT FILTERS
+    ------------------------------------- */
+
+    const filterButtons = document.querySelectorAll(".filter-btn");
+
+    const products = document.querySelectorAll(".product-card");
+
+
+    function applyFilter(category) {
+
+      filterButtons.forEach(function (button) {
+
+        const active = button.dataset.filter === category;
+
+        button.classList.toggle("active", active);
+
+        button.setAttribute("aria-pressed", String(active));
+
+      });
+
+
+      products.forEach(function (product) {
+
+        const matches =
+          category === "all" ||
+          product.dataset.category === category;
+
+        product.hidden = !matches;
+
+      });
+
+    }
+
+
+    filterButtons.forEach(function (button) {
+
+      button.addEventListener("click", function () {
+
+        applyFilter(button.dataset.filter);
+
+      });
+
+    });
+
+
+
+    /* -------------------------------------
+       4. COLLECTION LINKS
+    ------------------------------------- */
+
+    document.querySelectorAll("[data-category-link]").forEach(function (link) {
+
+      link.addEventListener("click", function () {
+
+        applyFilter(link.dataset.categoryLink);
+
+      });
+
+    });
+
+
+
+    /* -------------------------------------
+       5. PRODUCT ENQUIRIES
+    ------------------------------------- */
+
+    document.querySelectorAll("[data-product]").forEach(function (button) {
+
+      button.addEventListener("click", function () {
+
+        const productName = button.dataset.product;
+
+        const topic = document.getElementById("topic");
+
+        const message = document.getElementById("message");
+
+
+        if (
+          productName.includes("Korean")
+        ) {
+          topic.value = "Lumora Languages";
+
+        } else if (
+          productName.includes("Scholarship") ||
+          productName.includes("Study")
+        ) {
+          topic.value = "Lumora Scholar";
+
+        } else if (
+          productName.includes("Social Media") ||
+          productName.includes("Business")
+        ) {
+          topic.value = "Lumora Business";
+
+        } else if (
+          productName.includes("Birthday")
+        ) {
+          topic.value = "Lumora Invites";
+
+        } else {
+          topic.value = "Other";
+        }
+
+
+        message.value =
+          "Hello Lumora! I would like to enquire about: " +
+          productName +
+          ".\n\nMy requirements are: ";
+
+
+        document.getElementById("contact").scrollIntoView({
+          behavior: "smooth"
+        });
+
+      });
+
+    });
+
+
+
+    /* -------------------------------------
+       6. CONTACT FORM
+
+       This opens an email draft.
+       It does not automatically send
+       or store customer messages.
+    ------------------------------------- */
+
+    const contactForm = document.getElementById("contactForm");
+
+    const formMessage = document.getElementById("formMessage");
+
+
+    contactForm.addEventListener("submit"), function (event) {}
+
+      event.preventDefault();
+
+
+      if (
+        LUMORA_EMAIL === "Lumorastudio.ng@gmail.com" ||
+        !LUMORA_EMAIL
+      ) {
+
+
+
+      const name = document.getElementById("name").value.trim();
+
+      const email = document.getElementById("email").value.trim();
+
+      const topic = document.getElementById("topic").value;
+
+      const message = document.getElementById("message").value.trim();
+
+
+      const subject = encodeURIComponent(
+        "Lumora Studio enquiry: " + topic
+      );
+
+
+      const body = encodeURIComponent(
+        "Name: " + name +
+        "\nCustomer email: " + email +
+        "\nEnquiry type: " + topic +
+        "\n\nMessage:\n" + message
+      );
+
+
+      window.location.href =
+        "mailto:" + LUMORA_EMAIL +
+        "?subject=" + subject +
+        "&body=" + body;
+
+
+      formMessage.textContent =
+        "Lumorastudio.ng@gmail.com";
+
+    }
+
+
+
+    /* -------------------------------------
+       7. AUTOMATIC COPYRIGHT YEAR
+    ------------------------------------- */
+
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+
+  </script>
+
+</body>
+</html>
+
