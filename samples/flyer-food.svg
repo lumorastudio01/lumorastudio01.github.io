@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-labelledby="title desc">
+<title id="title">THE GOOD PLATE sample flyer</title><desc id="desc">Free illustrative flyer concept from Lumora Studio. Fictional sample wording and placeholder contact details.</desc>
+<defs><linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4D8C4"/><stop offset="1" stop-color="#D68F69"/></linearGradient></defs>
+<rect width="1080" height="1350" fill="url(#wash)"/><circle cx="910" cy="170" r="250" fill="#6B3828" opacity=".08"/><circle cx="130" cy="1170" r="310" fill="#fff" opacity=".12"/>
+<rect x="54" y="54" width="972" height="1242" rx="34" fill="none" stroke="#6B3828" stroke-opacity=".28" stroke-width="3"/>
+<path d="M790 290 C680 230 710 120 820 180 C930 240 900 390 790 410" fill="none" stroke="#6B3828" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity=".28"/>
+<text x="100" y="155" fill="#6B3828" font-family="Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="8">LUMORA SAMPLE SERIES</text>
+<text x="100" y="260" fill="#6B3828" font-family="Georgia,serif" font-size="32" font-style="italic">GOOD FOOD. GOOD MOOD.</text>
+<text x="100" y="490" fill="#6B3828" font-family="Arial,sans-serif" font-size="94" font-weight="800" letter-spacing="-3">THE GOOD PLATE</text>
+<text x="104" y="565" fill="#6B3828" font-family="Arial,sans-serif" font-size="34" font-weight="600">BIG FLAVOUR, MADE WITH CARE.</text>
+<line x1="100" y1="665" x2="980" y2="665" stroke="#6B3828" stroke-opacity=".45" stroke-width="3"/>
+<text x="100" y="755" fill="#6B3828" font-family="Arial,sans-serif" font-size="32" font-weight="700">FRESH MEALS · SMALL CHOPS · TRAYS</text>
+<rect x="100" y="870" width="880" height="126" rx="63" fill="#6B3828"/><text x="540" y="950" fill="#F4D8C4" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" font-weight="800" letter-spacing="3">ORDER TODAY</text>
+<text x="100" y="1145" fill="#6B3828" font-family="Arial,sans-serif" font-size="28" font-weight="700">@YOURBRAND · YOUR CONTACT DETAILS</text>
+<text x="100" y="1210" fill="#6B3828" opacity=".7" font-family="Arial,sans-serif" font-size="22" letter-spacing="4">ILLUSTRATIVE CONCEPT · NOT A CLIENT COMMISSION</text></svg>
