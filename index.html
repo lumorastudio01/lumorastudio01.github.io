@@ -385,6 +385,9 @@ button {
 }
 
 .collection-card {
+  display: block;
+  color: inherit;
+  text-decoration: none;
   overflow: hidden;
   border-radius: var(--radius);
   background: white;
@@ -599,6 +602,10 @@ button {
 }
 
 .product-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
   border: none;
   border-radius: 25px;
   background: var(--pink);
@@ -1349,17 +1356,16 @@ button {
 
     <div class="center">
       <p class="eyebrow">EXPLORE OUR LITTLE WORLD</p>
-      <h2 class="section-title">Four corners, <span>one Lumora.</span></h2>
+      <h2 class="section-title">Five little corners, <span>one Lumora.</span></h2>
       <p class="section-description">
         Discover the different sides of Lumora.
-        From learning and planning to creating and celebrating,
-        there's a little something here for every kind of idea.
+        From reading and studying to growing a business, celebrating and promoting your brand, there's a little something here for every kind of idea.
       </p>
     </div>
 
     <div class="collection-grid">
 
-      <article class="collection-card">
+      <a href="#shop" class="collection-card" data-category-link="booktok">
         <div class="collection-photo">
           <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=1200&q=85"
                alt="Korean-inspired cozy reading journal for BookTok readers" loading="lazy">
@@ -1369,11 +1375,11 @@ button {
           <span class="collection-number">LUMORA 001</span>
           <h3>Lumora Bookish</h3>
           <p>Korean-inspired reading journals, book trackers, reading challenges and cozy pages for your BookTok era.</p>
-          <a href="#shop" class="text-link" data-category-link="booktok">Explore Bookish Journals →</a>
+          <span class="text-link">Explore Bookish Journals →</span>
         </div>
-      </article>
+      </a>
 
-      <article class="collection-card">
+      <a href="#shop" class="collection-card" data-category-link="scholar">
         <div class="collection-photo">
           <img src="https://images.unsplash.com/photo-1507692049790-de58290a4334?auto=format&fit=crop&w=1200&q=85"
                alt="Student planning and study materials" loading="lazy">
@@ -1383,11 +1389,11 @@ button {
           <span class="collection-number">LUMORA 002</span>
           <h3>Lumora Scholar</h3>
           <p>Scholarship planners, university trackers and practical resources for your next academic chapter.</p>
-          <a href="#shop" class="text-link" data-category-link="scholar">Explore Scholar →</a>
+          <span class="text-link">Explore Scholar →</span>
         </div>
-      </article>
+      </a>
 
-      <article class="collection-card">
+      <a href="#shop" class="collection-card" data-category-link="business">
         <div class="collection-photo">
           <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85"
                alt="Creative small business workspace" loading="lazy">
@@ -1397,11 +1403,11 @@ button {
           <span class="collection-number">LUMORA 003</span>
           <h3>Lumora Business</h3>
           <p>Social media templates, content planners and helpful organisation tools for small businesses and creators.</p>
-          <a href="#shop" class="text-link" data-category-link="business">Explore Business →</a>
+          <span class="text-link">Explore Business →</span>
         </div>
-      </article>
+      </a>
 
-      <article class="collection-card">
+      <a href="#shop" class="collection-card" data-category-link="invites">
         <div class="collection-photo">
           <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=85"
                alt="Elegant invitation and stationery" loading="lazy">
@@ -1411,9 +1417,23 @@ button {
           <span class="collection-number">LUMORA 004</span>
           <h3>Lumora Invites</h3>
           <p>Digital birthday invitations, wedding stationery, graduation designs and personalised event graphics.</p>
-          <a href="#shop" class="text-link" data-category-link="invites">Explore Invites →</a>
+          <span class="text-link">Explore Invites →</span>
         </div>
-      </article>
+      </a>
+
+      <a href="#shop" class="collection-card" data-category-link="flyers">
+        <div class="collection-photo">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=85"
+               alt="Promotional flyer concept for a small business" loading="lazy">
+          <span class="photo-label">05 / PROMOTE</span>
+        </div>
+        <div class="collection-content">
+          <span class="collection-number">LUMORA 005</span>
+          <h3>Lumora Flyer Studio</h3>
+          <p>Eye-catching promotional designs for bakeries, hair brands, fashion stores, beauty businesses, restaurants and more.</p>
+          <span class="text-link">Explore Flyer Designs →</span>
+        </div>
+      </a>
 
     </div>
   </div>
@@ -1428,7 +1448,7 @@ button {
       <div>
         <p class="eyebrow">THE LUMORA SHOP</p>
         <h2 class="section-title">A little something <span>for you.</span></h2>
-        <p class="section-description">Explore Lumora's learning resources, planning tools and creative collections.</p>
+        <p class="section-description">Explore digital resources and custom creative designs from every Lumora collection.</p>
       </div>
       <div class="shop-note">♡ DIGITAL PRODUCTS & RESOURCES</div>
     </div>
@@ -1439,6 +1459,7 @@ button {
       <button class="filter-btn" data-filter="scholar">Scholar</button>
       <button class="filter-btn" data-filter="business">Business</button>
       <button class="filter-btn" data-filter="invites">Invites</button>
+      <button class="filter-btn" data-filter="flyers">Flyer Studio</button>
     </div>
 
     <div class="products">
@@ -1452,7 +1473,7 @@ button {
           <span class="product-category">LUMORA BOOKISH</span>
           <h3>Korean-Style Reading Journal</h3>
           <p>A cozy 34-page reading journal for your BookTok era, with book reviews, reading challenges, trackers, bookish awards and space for your favourite quotes.</p>
-          <div class="product-bottom"><span class="status">₦3,500</span><a class="product-button" href="korean-pastel-reading-workbook-v2.pdf" download="Lumora-Korean-Style-Reading-Journal.pdf">Download journal ↓</a></div>
+          <div class="product-bottom"><span class="status">₦3,500</span><a class="product-button" href="/korean-pastel-reading-workbook-v2.pdf" download="Lumora-Korean-Style-Reading-Journal.pdf">Download journal ↓</a></div>
         </div>
       </article>
 
@@ -1465,7 +1486,7 @@ button {
           <span class="product-category">LUMORA SCHOLAR</span>
           <h3>Scholarship Starter Kit</h3>
           <p>A practical starting pack for researching opportunities, organising requirements, tracking deadlines and preparing applications.</p>
-          <div class="product-bottom"><span class="status">₦6,500</span><button class="product-button" data-product="Scholarship Starter Kit">Enquire to order ♡</button></div>
+          <div class="product-bottom"><span class="status">₦6,500</span><a class="product-button" href="mailto:lumorastudio.ng@gmail.com?subject=Enquiry%3A%20Scholarship%20Starter%20Kit&body=Hello%20Lumora%20Studio%2C%0A%0AI%27m%20interested%20in%20the%20Scholarship%20Starter%20Kit.%20Please%20share%20the%20details.%0A%0AThank%20you.">Enquire to order ♡</a></div>
         </div>
       </article>
 
@@ -1478,7 +1499,7 @@ button {
           <span class="product-category">LUMORA INVITES</span>
           <h3>Digital Invitation Bundle</h3>
           <p>A collection of digital invitation designs for birthdays, celebrations and special occasions.</p>
-          <div class="product-bottom"><span class="status">₦5,000</span><button class="product-button" data-product="Digital Invitation Bundle">Enquire to order ♡</button></div>
+          <div class="product-bottom"><span class="status">₦5,000</span><a class="product-button" href="mailto:lumorastudio.ng@gmail.com?subject=Enquiry%3A%20Digital%20Invitation%20Bundle&body=Hello%20Lumora%20Studio%2C%0A%0AI%27m%20interested%20in%20the%20Digital%20Invitation%20Bundle.%20Please%20share%20the%20details.%0A%0AThank%20you.">Enquire to order ♡</a></div>
         </div>
       </article>
 
@@ -1491,14 +1512,126 @@ button {
           <span class="product-category">LUMORA BUSINESS</span>
           <h3>Social Media Content Calendar</h3>
           <p>Plan content ideas, posting dates, captions and promotional themes for a more organised social media presence.</p>
-          <div class="product-bottom"><span class="status">₦6,000–₦10,000</span><button class="product-button" data-product="Social Media Content Calendar">Enquire to order ♡</button></div>
+          <div class="product-bottom"><span class="status">₦6,000–₦10,000</span><a class="product-button" href="mailto:lumorastudio.ng@gmail.com?subject=Enquiry%3A%20Social%20Media%20Content%20Calendar&body=Hello%20Lumora%20Studio%2C%0A%0AI%27m%20interested%20in%20the%20Social%20Media%20Content%20Calendar.%20Please%20share%20the%20details.%0A%0AThank%20you.">Enquire to order ♡</a></div>
         </div>
       </article>
 
+
+      <article class="product-card" data-category="flyers">
+        <div class="product-photo">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1200&q=85" alt="Cake and bakery promotional design inspiration" loading="lazy">
+          <span class="product-label">FLYER DESIGN • BAKERY</span>
+        </div>
+        <div class="product-content">
+          <span class="product-category">LUMORA FLYER STUDIO</span>
+          <h3>Sweet Bites Bakery Flyer</h3>
+          <p>For cake shops, home bakers, dessert boxes, new menus and weekend offers.</p>
+          <div class="product-bottom">
+            <span class="status">Custom design</span>
+            <a class="product-button" href="mailto:lumorastudio.ng@gmail.com?subject=Enquiry%3A%20Bakery%20Flyer%20Design&body=Hello%20Lumora%20Studio%2C%0A%0AI%27m%20interested%20in%20a%20Bakery%20Flyer%20Design.%20Please%20share%20the%20design%20options%20and%20pricing.%0A%0AThank%20you.">Request flyer ♡</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="flyers">
+        <div class="product-photo">
+          <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=85" alt="Hair salon and styling design inspiration" loading="lazy">
+          <span class="product-label">FLYER DESIGN • HAIR</span>
+        </div>
+        <div class="product-content">
+          <span class="product-category">LUMORA FLYER STUDIO</span>
+          <h3>The Hair Edit Flyer</h3>
+          <p>Promote wigs, braids, bundles, salon appointments, hair transformations and new arrivals.</p>
+          <div class="product-bottom">
+            <span class="status">Custom design</span>
+            <a class="product-button" href="mailto:lumorastudio.ng@gmail.com?subject=Enquiry%3A%20Hair%20Business%20Flyer%20Design&body=Hello%20Lumora%20Studio%2C%0A%0AI%27m%20interested%20in%20a%20Hair%20Business%20Flyer%20Design.%20Please%20share%20the%20design%20options%20and%20pricing.%0A%0AThank%20you.">Request flyer ♡</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="flyers">
+        <div class="product-photo">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85" alt="Fashion boutique and clothing promotion inspiration" loading="lazy">
+          <span class="product-label">FLYER DESIGN • FASHION</span>
+        </div>
+        <div class="product-content">
+          <span class="product-category">LUMORA FLYER STUDIO</span>
+          <h3>The New Edit Fashion Flyer</h3>
+          <p>For boutique collections, clothing sales, restocks and new-season drops.</p>
+          <div class="product-bottom">
+            <span class="status">Custom design</span>
+            <a class="product-button" href="mailto:lumorastudio.ng@gmail.com?subject=Enquiry%3A%20Fashion%20Flyer%20Design&body=Hello%20Lumora%20Studio%2C%0A%0AI%27m%20interested%20in%20a%20Fashion%20Flyer%20Design.%20Please%20share%20the%20design%20options%20and%20pricing.%0A%0AThank%20you.">Request flyer ♡</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="flyers">
+        <div class="product-photo">
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1200&q=85" alt="Beauty and nail salon promotional inspiration" loading="lazy">
+          <span class="product-label">FLYER DESIGN • BEAUTY</span>
+        </div>
+        <div class="product-content">
+          <span class="product-category">LUMORA FLYER STUDIO</span>
+          <h3>The Glow Room Beauty Flyer</h3>
+          <p>For nail techs, makeup artists, lash artists, skincare brands and beauty appointments.</p>
+          <div class="product-bottom">
+            <span class="status">Custom design</span>
+            <a class="product-button" href="mailto:lumorastudio.ng@gmail.com?subject=Enquiry%3A%20Beauty%20Business%20Flyer%20Design&body=Hello%20Lumora%20Studio%2C%0A%0AI%27m%20interested%20in%20a%20Beauty%20Business%20Flyer%20Design.%20Please%20share%20the%20design%20options%20and%20pricing.%0A%0AThank%20you.">Request flyer ♡</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="flyers">
+        <div class="product-photo">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=85" alt="Restaurant and food business promotion inspiration" loading="lazy">
+          <span class="product-label">FLYER DESIGN • FOOD</span>
+        </div>
+        <div class="product-content">
+          <span class="product-category">LUMORA FLYER STUDIO</span>
+          <h3>The Table Food Flyer</h3>
+          <p>For restaurant specials, food trays, small chops, delivery menus and seasonal offers.</p>
+          <div class="product-bottom">
+            <span class="status">Custom design</span>
+            <a class="product-button" href="mailto:lumorastudio.ng@gmail.com?subject=Enquiry%3A%20Food%20Business%20Flyer%20Design&body=Hello%20Lumora%20Studio%2C%0A%0AI%27m%20interested%20in%20a%20Food%20Business%20Flyer%20Design.%20Please%20share%20the%20design%20options%20and%20pricing.%0A%0AThank%20you.">Request flyer ♡</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="flyers">
+        <div class="product-photo">
+          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=85" alt="Event planning and celebration design inspiration" loading="lazy">
+          <span class="product-label">FLYER DESIGN • EVENTS</span>
+        </div>
+        <div class="product-content">
+          <span class="product-category">LUMORA FLYER STUDIO</span>
+          <h3>Make It a Moment Event Flyer</h3>
+          <p>For event planning, decorations, rentals, birthday packages, weddings and celebrations.</p>
+          <div class="product-bottom">
+            <span class="status">Custom design</span>
+            <a class="product-button" href="mailto:lumorastudio.ng@gmail.com?subject=Enquiry%3A%20Event%20Flyer%20Design&body=Hello%20Lumora%20Studio%2C%0A%0AI%27m%20interested%20in%20a%20Event%20Flyer%20Design.%20Please%20share%20the%20design%20options%20and%20pricing.%0A%0AThank%20you.">Request flyer ♡</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="flyers">
+        <div class="product-photo">
+          <img src="https://images.unsplash.com/photo-1507692049790-de58290a4334?auto=format&fit=crop&w=1200&q=85" alt="Church gathering and community programme inspiration" loading="lazy">
+          <span class="product-label">FLYER DESIGN • CHURCH</span>
+        </div>
+        <div class="product-content">
+          <span class="product-category">LUMORA FLYER STUDIO</span>
+          <h3>Sunday Worship Programme Flyer</h3>
+          <p>For church services, youth programmes, conferences and community events.</p>
+          <div class="product-bottom">
+            <span class="status">Custom design</span>
+            <a class="product-button" href="mailto:lumorastudio.ng@gmail.com?subject=Enquiry%3A%20Church%20Programme%20Flyer%20Design&body=Hello%20Lumora%20Studio%2C%0A%0AI%27m%20interested%20in%20a%20Church%20Programme%20Flyer%20Design.%20Please%20share%20the%20design%20options%20and%20pricing.%0A%0AThank%20you.">Request flyer ♡</a>
+          </div>
+        </div>
+      </article>
     </div>
 
     <div class="center" style="margin-top:35px">
-      <p class="script">Thoughtful resources for learning, planning and creating. ✿</p>
+      <p class="script">Useful downloads and custom designs, made with care. ✿</p>
     </div>
 
   </div>
@@ -1891,21 +2024,6 @@ document.querySelectorAll("[data-category-link]").forEach(link => {
   link.addEventListener("click", function () {
 
     filterProducts(link.dataset.categoryLink);
-
-  });
-
-});
-
-
-/* PRODUCT ENQUIRY SHORTCUTS */
-
-document.querySelectorAll("[data-product]").forEach(button => {
-
-  button.addEventListener("click", function () {
-
-    document.getElementById("contact").scrollIntoView({
-      behavior: "smooth"
-    });
 
   });
 
