@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-labelledby="title desc">
+<title id="title">SWEET CRUMBS sample flyer</title><desc id="desc">Free illustrative flyer concept from Lumora Studio. Fictional sample wording and placeholder contact details.</desc>
+<defs><linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF1CF"/><stop offset="1" stop-color="#F1C5A7"/></linearGradient></defs>
+<rect width="1080" height="1350" fill="url(#wash)"/><circle cx="910" cy="170" r="250" fill="#744C3D" opacity=".08"/><circle cx="130" cy="1170" r="310" fill="#fff" opacity=".12"/>
+<rect x="54" y="54" width="972" height="1242" rx="34" fill="none" stroke="#744C3D" stroke-opacity=".28" stroke-width="3"/>
+<path d="M800 320 C700 200 900 130 920 280 C940 430 760 480 710 350" fill="none" stroke="#744C3D" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity=".28"/>
+<text x="100" y="155" fill="#744C3D" font-family="Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="8">LUMORA SAMPLE SERIES</text>
+<text x="100" y="260" fill="#744C3D" font-family="Georgia,serif" font-size="32" font-style="italic">FRESH FROM THE OVEN</text>
+<text x="100" y="490" fill="#744C3D" font-family="Arial,sans-serif" font-size="94" font-weight="800" letter-spacing="-3">SWEET CRUMBS</text>
+<text x="104" y="565" fill="#744C3D" font-family="Arial,sans-serif" font-size="34" font-weight="600">BAKED FRESH. MADE WITH LOVE.</text>
+<line x1="100" y1="665" x2="980" y2="665" stroke="#744C3D" stroke-opacity=".45" stroke-width="3"/>
+<text x="100" y="755" fill="#744C3D" font-family="Arial,sans-serif" font-size="32" font-weight="700">CAKES · PASTRIES · DESSERT BOXES</text>
+<rect x="100" y="870" width="880" height="126" rx="63" fill="#744C3D"/><text x="540" y="950" fill="#FFF1CF" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" font-weight="800" letter-spacing="3">ORDER YOUR TREATS</text>
+<text x="100" y="1145" fill="#744C3D" font-family="Arial,sans-serif" font-size="28" font-weight="700">@YOURBRAND · YOUR CONTACT DETAILS</text>
+<text x="100" y="1210" fill="#744C3D" opacity=".7" font-family="Arial,sans-serif" font-size="22" letter-spacing="4">ILLUSTRATIVE CONCEPT · NOT A CLIENT COMMISSION</text></svg>
