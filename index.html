@@ -1266,6 +1266,49 @@ button {
     transition-duration: .01ms !important;
   }
 }
+
+/* LUMORA CODED COVER ART */
+.lumora-art{--art-bg:#f3e8df;--art-paper:#fffaf4;--art-accent:#d7a8b8;--art-ink:#76615d;position:relative;isolation:isolate;width:100%;height:100%;min-height:185px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:15px 17px;background:radial-gradient(circle at 82% 16%,rgba(255,255,255,.84),transparent 26%),linear-gradient(145deg,var(--art-bg),#fffaf5);color:var(--art-ink)}
+.lumora-art:before{content:"";position:absolute;z-index:-1;width:190px;height:190px;right:-70px;top:-75px;border-radius:50%;background:var(--art-accent);opacity:.20}
+.lumora-art:after{content:"";position:absolute;z-index:-1;width:145px;height:145px;left:-75px;bottom:-65px;border-radius:50%;background:#fff;opacity:.45}
+.art-top{font-size:8px;letter-spacing:2.2px;font-weight:900;text-transform:uppercase;opacity:.72}
+.art-scene{height:58%;min-height:100px;display:grid;place-items:center;position:relative}
+.art-object{position:relative;width:70%;height:78%;min-height:92px;filter:drop-shadow(0 9px 12px rgba(91,65,70,.12))}
+.art-caption{display:flex;flex-direction:column;gap:3px;position:relative;z-index:1}
+.art-caption strong{font:600 clamp(17px,2.1vw,25px)/1.1 var(--heading);letter-spacing:.1px}
+.art-caption span{font-size:8px;letter-spacing:1.6px;text-transform:uppercase;font-weight:900;opacity:.72}
+.art-mini{position:absolute;right:17px;top:15px;font:22px var(--script);color:var(--art-accent)}
+.art-object-bookish i{position:absolute;left:9%;width:82%;height:31%;border-radius:7px;background:#fff8f0;border:1px solid rgba(130,95,104,.16);box-shadow:0 5px 8px rgba(90,65,70,.07)}
+.art-object-bookish i:nth-child(1){bottom:3%;background:#e8dce9;transform:rotate(3deg)}
+.art-object-bookish i:nth-child(2){bottom:30%;background:#fffaf2;transform:rotate(-2deg)}
+.art-object-bookish i:nth-child(3){bottom:57%;background:#f2dce4;transform:rotate(2deg)}
+.art-object-bookish:after{content:"";position:absolute;z-index:2;left:48%;top:0;width:15%;height:100%;background:linear-gradient(90deg,#e6afc2,#f8dce7,#d795ad);opacity:.9}
+.art-object-bookish b{position:absolute;z-index:3;left:43%;top:4%;width:28%;height:22%;border:6px solid #d99ab0;border-bottom:0;border-radius:50% 50% 0 0;transform:rotate(8deg)}
+.art-object-scholar{width:76%;height:80%;background:var(--art-paper);border:1px solid #e4d8cf;border-radius:8px;transform:rotate(-3deg);padding:16px 13px}
+.art-object-scholar:before{content:"WEEKLY STUDY PLAN";display:block;font:700 9px var(--body);letter-spacing:1.4px;color:#997d82;border-bottom:1px solid #eadde0;padding-bottom:8px}
+.art-object-scholar:after{content:"";position:absolute;left:14px;right:14px;top:43px;bottom:15px;background:repeating-linear-gradient(to bottom,transparent 0 17px,#eadfe0 18px 19px),repeating-linear-gradient(to right,transparent 0 52px,#eadfe0 53px 54px);opacity:.9}
+.art-object-korean{width:62%;height:88%;background:#fffaf3;border:1px solid #e4d6d2;border-radius:10px;transform:rotate(3deg);display:grid;place-items:center}
+.art-object-korean:before{content:"가나다";font:600 clamp(23px,3vw,38px) var(--body);color:#a77d91;letter-spacing:5px}
+.art-object-korean:after{content:"KOREAN STUDY NOTES";position:absolute;bottom:12px;font-size:7px;letter-spacing:1.5px;color:#9c8881}
+.art-object-business{width:76%;height:72%;border-radius:10px;background:#f4e8e8;border:5px solid #bca5ae;transform:perspective(260px) rotateX(3deg);padding:10px}
+.art-object-business:before{content:"";position:absolute;inset:10px 10px 19px;border-radius:4px;background:linear-gradient(135deg,#f8e4ec,#e6dff0)}
+.art-object-business:after{content:"LUMORA\A CREATE · PLAN · GROW";white-space:pre;position:absolute;left:0;right:0;top:30%;text-align:center;font:600 11px/2 var(--heading);color:#997286}
+.art-object-invites{width:65%;height:85%;background:#fffaf6;border:1px solid #e9d9d7;border-radius:5px;transform:rotate(-4deg);display:grid;place-items:center}
+.art-object-invites:before{content:"YOU'RE INVITED";font:italic 22px Georgia,serif;color:#ad8491}
+.art-object-invites:after{content:"♡";position:absolute;top:10px;right:16px;font-size:19px;color:#d6a5b6}
+.art-object-flyer{width:74%;height:82%;background:#fff8ed;border:1px solid #e6d5c5;border-radius:4px;transform:rotate(-4deg);display:grid;place-items:center}
+.art-object-flyer:before{content:"BAKERY\A HAIR\A BEAUTY";white-space:pre;text-align:center;font:700 17px/1.65 var(--heading);letter-spacing:1px;color:#9e7782}
+.art-object-flyer:after{content:"SAMPLE DESIGNS";position:absolute;bottom:12px;font-size:7px;letter-spacing:2px;color:#9b897b}
+.art-object-generic{width:68%;height:80%;background:var(--art-paper);border:1px solid #e6d8d2;border-radius:9px;transform:rotate(-2deg);display:grid;place-items:center}
+.art-object-generic:before{content:"LUMORA";font:600 24px var(--heading);color:#ad8491}
+.art-bookish{--art-bg:#f2e7e0;--art-accent:#d8a1b6;--art-ink:#795e60}
+.art-scholar{--art-bg:#e9e4ee;--art-accent:#b8a7c8;--art-ink:#625a70}
+.art-korean{--art-bg:#e8e1dc;--art-accent:#d4a8b6;--art-ink:#735e65}
+.art-business{--art-bg:#e8e4dd;--art-accent:#c9b8ae;--art-ink:#695f5a}
+.art-invites{--art-bg:#f3e5e7;--art-accent:#d7a5b7;--art-ink:#805e6c}
+.art-flyer{--art-bg:#eee6dc;--art-accent:#c9b09a;--art-ink:#705d53}
+@media(max-width:700px){.art-caption strong{font-size:17px}.lumora-art{padding:13px}.art-object{min-height:82px}}
+
 </style>
 </head>
 
@@ -1367,8 +1410,7 @@ button {
 
       <a href="collection.html?category=booktok" class="collection-card">
         <div class="collection-photo">
-          <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=1200&q=85"
-               alt="Korean-inspired cozy reading journal for BookTok readers" loading="lazy">
+<div class="lumora-art art-bookish" aria-label="BOOKISH COLLECTION"><span class="art-top">LUMORA STUDIO · DIGITAL COLLECTION</span><span class="art-mini">♡</span><div class="art-scene"><div class="art-object art-object-bookish"><i></i><i></i><i></i><b></b></div></div><div class="art-caption"><strong>BOOKISH COLLECTION</strong><span>Read • Record • Repeat</span></div></div>
           <span class="photo-label">01 / BOOKTOK</span>
         </div>
         <div class="collection-content">
@@ -1381,8 +1423,7 @@ button {
 
       <a href="collection.html?category=scholar" class="collection-card">
         <div class="collection-photo">
-          <img src="https://images.unsplash.com/photo-1507692049790-de58290a4334?auto=format&fit=crop&w=1200&q=85"
-               alt="Student planning and study materials" loading="lazy">
+<div class="lumora-art art-scholar" aria-label="THE STUDENT EDIT"><span class="art-top">LUMORA STUDIO · DIGITAL COLLECTION</span><span class="art-mini">♡</span><div class="art-scene"><div class="art-object art-object-scholar"><i></i><i></i><i></i><b></b></div></div><div class="art-caption"><strong>THE STUDENT EDIT</strong><span>Plan • Prepare • Progress</span></div></div>
           <span class="photo-label">02 / PLAN</span>
         </div>
         <div class="collection-content">
@@ -1395,8 +1436,7 @@ button {
 
       <a href="collection.html?category=business" class="collection-card">
         <div class="collection-photo">
-          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85"
-               alt="Creative small business workspace" loading="lazy">
+<div class="lumora-art art-business" aria-label="SMALL BUSINESS TOOLS"><span class="art-top">LUMORA STUDIO · DIGITAL COLLECTION</span><span class="art-mini">♡</span><div class="art-scene"><div class="art-object art-object-business"><i></i><i></i><i></i><b></b></div></div><div class="art-caption"><strong>SMALL BUSINESS TOOLS</strong><span>Create • Share • Grow</span></div></div>
           <span class="photo-label">03 / BUILD</span>
         </div>
         <div class="collection-content">
@@ -1409,8 +1449,7 @@ button {
 
       <a href="collection.html?category=invites" class="collection-card">
         <div class="collection-photo">
-          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=85"
-               alt="Elegant invitation and stationery" loading="lazy">
+<div class="lumora-art art-invites" aria-label="LITTLE CELEBRATIONS"><span class="art-top">LUMORA STUDIO · DIGITAL COLLECTION</span><span class="art-mini">♡</span><div class="art-scene"><div class="art-object art-object-invites"><i></i><i></i><i></i><b></b></div></div><div class="art-caption"><strong>LITTLE CELEBRATIONS</strong><span>Make it memorable</span></div></div>
           <span class="photo-label">04 / CELEBRATE</span>
         </div>
         <div class="collection-content">
@@ -1423,8 +1462,7 @@ button {
 
       <a href="collection.html?category=flyers" class="collection-card">
         <div class="collection-photo">
-          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=85"
-               alt="Promotional flyer concept for a small business" loading="lazy">
+<div class="lumora-art art-flyer" aria-label="FLYER DESIGN SAMPLES"><span class="art-top">LUMORA STUDIO · DIGITAL COLLECTION</span><span class="art-mini">♡</span><div class="art-scene"><div class="art-object art-object-flyer"><i></i><i></i><i></i><b></b></div></div><div class="art-caption"><strong>FLYER DESIGN SAMPLES</strong><span>Ideas for every business</span></div></div>
           <span class="photo-label">05 / PROMOTE</span>
         </div>
         <div class="collection-content">
@@ -1466,7 +1504,7 @@ button {
 
       <article class="product-card" data-category="booktok" data-product-link="product.html?id=korean-reading-journal">
         <div class="product-photo">
-          <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=1200&q=85" alt="Lumora Korean-style BookTok reading journal" loading="lazy">
+<div class="lumora-art art-bookish" aria-label="KOREAN-STYLE READING JOURNAL"><span class="art-top">LUMORA STUDIO · DIGITAL COLLECTION</span><span class="art-mini">♡</span><div class="art-scene"><div class="art-object art-object-bookish"><i></i><i></i><i></i><b></b></div></div><div class="art-caption"><strong>KOREAN-STYLE READING JOURNAL</strong><span>Book reviews • Reading trackers</span></div></div>
           <span class="product-label">BOOKTOK • READING JOURNAL</span>
         </div>
         <div class="product-content">
@@ -1479,7 +1517,7 @@ button {
 
       <article class="product-card" data-category="scholar" data-product-link="product.html?id=scholarship-starter-kit">
         <div class="product-photo">
-          <img src="https://images.unsplash.com/photo-1453738773917-9c3eff1db985?auto=format&fit=crop&w=1200&q=85" alt="Lumora Scholarship Starter Kit cover" loading="lazy">
+<div class="lumora-art art-scholar" aria-label="SCHOLARSHIP STARTER KIT"><span class="art-top">LUMORA STUDIO · DIGITAL COLLECTION</span><span class="art-mini">♡</span><div class="art-scene"><div class="art-object art-object-scholar"><i></i><i></i><i></i><b></b></div></div><div class="art-caption"><strong>SCHOLARSHIP STARTER KIT</strong><span>Research • Organise • Apply</span></div></div>
           <span class="product-label">SCHOLAR</span>
         </div>
         <div class="product-content">
@@ -1492,7 +1530,7 @@ button {
 
       <article class="product-card" data-category="invites" data-product-link="product.html?id=digital-invitation-bundle">
         <div class="product-photo">
-          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=85" alt="Purple digital birthday invitation from the Lumora portfolio" loading="lazy">
+<div class="lumora-art art-invites" aria-label="DIGITAL INVITATION BUNDLE"><span class="art-top">LUMORA STUDIO · DIGITAL COLLECTION</span><span class="art-mini">♡</span><div class="art-scene"><div class="art-object art-object-invites"><i></i><i></i><i></i><b></b></div></div><div class="art-caption"><strong>DIGITAL INVITATION BUNDLE</strong><span>Celebrate beautifully</span></div></div>
           <span class="product-label">INVITES</span>
         </div>
         <div class="product-content">
@@ -1505,7 +1543,7 @@ button {
 
       <article class="product-card" data-category="business" data-product-link="product.html?id=social-media-calendar">
         <div class="product-photo">
-          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=85" alt="Lumora Social Media Content Calendar cover" loading="lazy">
+<div class="lumora-art art-business" aria-label="SOCIAL MEDIA CALENDAR"><span class="art-top">LUMORA STUDIO · DIGITAL COLLECTION</span><span class="art-mini">♡</span><div class="art-scene"><div class="art-object art-object-business"><i></i><i></i><i></i><b></b></div></div><div class="art-caption"><strong>SOCIAL MEDIA CALENDAR</strong><span>Plan your content</span></div></div>
           <span class="product-label">BUSINESS</span>
         </div>
         <div class="product-content">
@@ -1519,7 +1557,7 @@ button {
 
       <article class="product-card" data-category="flyers" data-product-link="product.html?id=flyer-bakery">
         <div class="product-photo">
-          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1200&q=85" alt="Cake and bakery promotional design inspiration" loading="lazy">
+<div class="lumora-art art-flyer" aria-label="BAKERY FLYER SAMPLE"><span class="art-top">LUMORA STUDIO · DIGITAL COLLECTION</span><span class="art-mini">♡</span><div class="art-scene"><div class="art-object art-object-flyer"><i></i><i></i><i></i><b></b></div></div><div class="art-caption"><strong>BAKERY FLYER SAMPLE</strong><span>Fresh ideas for bakeries</span></div></div>
           <span class="product-label">FLYER DESIGN • BAKERY</span>
         </div>
         <div class="product-content">
@@ -1535,7 +1573,7 @@ button {
 
       <article class="product-card" data-category="flyers" data-product-link="product.html?id=flyer-hair">
         <div class="product-photo">
-          <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=85" alt="Hair salon and styling design inspiration" loading="lazy">
+<div class="lumora-art art-flyer" aria-label="HAIR BUSINESS FLYER"><span class="art-top">LUMORA STUDIO · DIGITAL COLLECTION</span><span class="art-mini">♡</span><div class="art-scene"><div class="art-object art-object-flyer"><i></i><i></i><i></i><b></b></div></div><div class="art-caption"><strong>HAIR BUSINESS FLYER</strong><span>Promote your hair brand</span></div></div>
           <span class="product-label">FLYER DESIGN • HAIR</span>
         </div>
         <div class="product-content">
@@ -1551,7 +1589,7 @@ button {
 
       <article class="product-card" data-category="flyers" data-product-link="product.html?id=flyer-fashion">
         <div class="product-photo">
-          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85" alt="Fashion boutique and clothing promotion inspiration" loading="lazy">
+<div class="lumora-art art-flyer" aria-label="FASHION FLYER SAMPLE"><span class="art-top">LUMORA STUDIO · DIGITAL COLLECTION</span><span class="art-mini">♡</span><div class="art-scene"><div class="art-object art-object-flyer"><i></i><i></i><i></i><b></b></div></div><div class="art-caption"><strong>FASHION FLYER SAMPLE</strong><span>New arrivals • New season</span></div></div>
           <span class="product-label">FLYER DESIGN • FASHION</span>
         </div>
         <div class="product-content">
@@ -1567,7 +1605,7 @@ button {
 
       <article class="product-card" data-category="flyers" data-product-link="product.html?id=flyer-beauty">
         <div class="product-photo">
-          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1200&q=85" alt="Beauty and nail salon promotional inspiration" loading="lazy">
+<div class="lumora-art art-flyer" aria-label="BEAUTY FLYER SAMPLE"><span class="art-top">LUMORA STUDIO · DIGITAL COLLECTION</span><span class="art-mini">♡</span><div class="art-scene"><div class="art-object art-object-flyer"><i></i><i></i><i></i><b></b></div></div><div class="art-caption"><strong>BEAUTY FLYER SAMPLE</strong><span>Your beauty business</span></div></div>
           <span class="product-label">FLYER DESIGN • BEAUTY</span>
         </div>
         <div class="product-content">
@@ -1583,7 +1621,7 @@ button {
 
       <article class="product-card" data-category="flyers" data-product-link="product.html?id=flyer-food">
         <div class="product-photo">
-          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=85" alt="Restaurant and food business promotion inspiration" loading="lazy">
+<div class="lumora-art art-flyer" aria-label="FOOD BUSINESS FLYER"><span class="art-top">LUMORA STUDIO · DIGITAL COLLECTION</span><span class="art-mini">♡</span><div class="art-scene"><div class="art-object art-object-flyer"><i></i><i></i><i></i><b></b></div></div><div class="art-caption"><strong>FOOD BUSINESS FLYER</strong><span>Menus • Meals • Offers</span></div></div>
           <span class="product-label">FLYER DESIGN • FOOD</span>
         </div>
         <div class="product-content">
@@ -1599,7 +1637,7 @@ button {
 
       <article class="product-card" data-category="flyers" data-product-link="product.html?id=flyer-event">
         <div class="product-photo">
-          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=85" alt="Event planning and celebration design inspiration" loading="lazy">
+<div class="lumora-art art-flyer" aria-label="EVENT FLYER SAMPLE"><span class="art-top">LUMORA STUDIO · DIGITAL COLLECTION</span><span class="art-mini">♡</span><div class="art-scene"><div class="art-object art-object-flyer"><i></i><i></i><i></i><b></b></div></div><div class="art-caption"><strong>EVENT FLYER SAMPLE</strong><span>Celebrate every moment</span></div></div>
           <span class="product-label">FLYER DESIGN • EVENTS</span>
         </div>
         <div class="product-content">
@@ -1615,7 +1653,7 @@ button {
 
       <article class="product-card" data-category="flyers" data-product-link="product.html?id=flyer-church">
         <div class="product-photo">
-          <img src="https://images.unsplash.com/photo-1507692049790-de58290a4334?auto=format&fit=crop&w=1200&q=85" alt="Church gathering and community programme inspiration" loading="lazy">
+<div class="lumora-art art-flyer" aria-label="CHURCH FLYER SAMPLE"><span class="art-top">LUMORA STUDIO · DIGITAL COLLECTION</span><span class="art-mini">♡</span><div class="art-scene"><div class="art-object art-object-flyer"><i></i><i></i><i></i><b></b></div></div><div class="art-caption"><strong>CHURCH FLYER SAMPLE</strong><span>Gather • Worship • Connect</span></div></div>
           <span class="product-label">FLYER DESIGN • CHURCH</span>
         </div>
         <div class="product-content">
