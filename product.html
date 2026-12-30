@@ -69,15 +69,26 @@ const items={
 "digital-invitation-bundle":{name:"Digital Invitation Bundle",category:"LUMORA INVITES",collection:"invites",image:invite,price:"₦5,000",kind:"enquiry",description:"A digital invitation design bundle for birthdays, celebrations and special occasions.",features:["Digital invitation options","Personalised event wording","Custom colour and detail discussion"],notice:"Custom order. Email Lumora to confirm the invitation style, delivery format and final details before payment."}
 };
 const flyers=[
-["flyer-bakery","Sweet Crumbs Bakery Flyer","samples/flyer-bakery.svg","A warm bakery promotion concept for cakes, pastries and dessert boxes."],
-["flyer-hair","The Crown Edit Hair Flyer","samples/flyer-hair.svg","A polished hair-business concept for wigs, braids and installs."],
-["flyer-fashion","The Style Edit Fashion Flyer","samples/flyer-fashion.svg","A modern boutique concept for new arrivals and seasonal sales."],
-["flyer-beauty","Glow Atelier Beauty Flyer","samples/flyer-beauty.svg","A soft beauty-service concept for nails, lashes and makeup."],
-["flyer-food","The Good Plate Food Flyer","samples/flyer-food.svg","A lively food-business concept for meals and delivery menus."],
-["flyer-event","Make It a Moment Event Flyer","samples/flyer-event.svg","A celebratory concept for birthdays and special occasions."],
-["flyer-church","Sunday Worship Service Flyer","samples/flyer-church.svg","A calm church-event concept for worship gatherings."]
+["flyer-hair","The Hair Edit Salon Flyer","image_10b0b10a.jpg","An uploaded flyer example for a hair and styling business.",true],
+["flyer-bakery","Sweet Bite Bakery Flyer","","Bakery flyer sample is being prepared.",false],
+["flyer-fashion","Velvèra Fashion Sale Flyer","","Fashion sale flyer sample is being prepared.",false],
+["flyer-beauty","The Glow Room Beauty Flyer","","Beauty flyer sample is being prepared.",false],
+["flyer-food","The Table Food Flyer","","Food flyer sample is being prepared.",false],
+["flyer-event","Event Invitation Flyer","","Event flyer sample is being prepared.",false],
+["flyer-church","Sunday Worship Service Flyer","","Church flyer sample is being prepared.",false]
 ];
-flyers.forEach(([id,name,file,description])=>items[id]={name,category:"LUMORA FLYER STUDIO · FREE SAMPLE",collection:"flyers",image:file,price:"FREE SAMPLE",kind:"free",file,description,features:flyerFeatures,notice:flyerNotice});
+flyers.forEach(([id,name,file,description,available])=>items[id]={
+ name,
+ category:available?"LUMORA FLYER STUDIO · FREE SAMPLE":"LUMORA FLYER STUDIO · COMING SOON",
+ collection:"flyers",
+ image:available?file:"",
+ price:available?"FREE SAMPLE":"Coming soon",
+ kind:available?"free":"soon",
+ file:available?file:null,
+ description,
+ features:available?flyerFeatures:["This flyer design is not available yet. It will appear in the shop when the finished sample is ready."],
+ notice:available?flyerNotice:"This flyer sample is still being prepared. It is not available to download or order yet."
+});
 const id=new URLSearchParams(location.search).get("id")||"korean-reading-journal",p=items[id]||items["korean-reading-journal"];
 document.title=p.name+" | Lumora Studio";
 document.getElementById("name").textContent=p.name;document.getElementById("category").textContent=p.category;document.getElementById("description").textContent=p.description;document.getElementById("price").textContent=p.price;document.getElementById("status").textContent=p.kind==="paid"?"PRICE · PAID PDF":p.kind==="free"?"PRICE · FREE SAMPLE":p.kind==="soon"?"AVAILABILITY":"PRICE · CUSTOM ORDER";function coverType(id){if(id.startsWith("flyer-"))return "flyer";if(id==="korean-reading-journal"||id==="reading-challenge")return "bookish";if(id.startsWith("hangul")||id.startsWith("korean-"))return "korean";if(id.includes("scholar")||id.includes("gks")||id.includes("study-abroad")||id.includes("jamb")||id.includes("waec"))return "scholar";if(id.includes("business")||id.includes("social-media")||id.includes("caption"))return "business";if(id.includes("invitation"))return "invites";return "generic";}
